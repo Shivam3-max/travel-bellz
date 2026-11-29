@@ -1,0 +1,11 @@
+node_modules
+.next
+data/raw
+*.log
+.DS_Store
+next-env.d.ts
+data/admin.db*
+data/uploads
+data/leads.jsonl
+data/backup-tmp.db
+tsconfig.tsbuildinfo

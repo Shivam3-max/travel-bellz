@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><title>sink</title>
+<script>
+addEventListener('message', async (e) => {
+  const { kind, name, data, id } = e.data || {};
+  if (!kind) return;
+  try {
+    const r = await fetch(`/?kind=${kind}&name=${encodeURIComponent(name)}`, { method: 'POST', body: typeof data === 'string' ? data : JSON.stringify(data) });
+    e.source.postMessage({ ack: id, ok: r.ok }, '*');
+  } catch (err) { e.source.postMessage({ ack: id, ok: false, err: String(err) }, '*'); }
+});
+parent !== window && parent.postMessage({ sinkReady: true }, '*');
+</script>

@@ -1,0 +1,426 @@
+{
+  "_note": "Hero banner artwork. Photos are paths under public/img. Edit, then run: node scripts/banners/render.mjs --seed",
+  "banners": [
+    {
+      "id": "home-1",
+      "slot": "home",
+      "size": "lg",
+      "sort": 1,
+      "stamp": [
+        "EUROPE",
+        "& BEYOND"
+      ],
+      "bg": "dest/zermatt.jpg",
+      "photos": [
+        [
+          "dest/italy.jpg",
+          "Venice, Italy"
+        ],
+        [
+          "dest/cappadocia.jpg",
+          "Cappadocia, Türkiye"
+        ]
+      ],
+      "title": "The world, planned from Panchkula",
+      "subtitle": "Europe, Asia, Australia and beyond — Thomas Cook holidays with a local team you can meet in person.",
+      "link": "/holidays/international"
+    },
+    {
+      "id": "home-2",
+      "slot": "home",
+      "size": "lg",
+      "sort": 2,
+      "stamp": [
+        "INCREDIBLE",
+        "INDIA"
+      ],
+      "bg": "dest/ladakh.jpg",
+      "photos": [
+        [
+          "dest/kerala.jpg",
+          "Backwaters, Kerala"
+        ],
+        [
+          "dest/udaipur.jpg",
+          "Udaipur, Rajasthan"
+        ]
+      ],
+      "title": "India, from the Himalayas to the backwaters",
+      "subtitle": "Ladakh, Kerala, Rajasthan, the North-East — hand-picked Thomas Cook India holidays.",
+      "link": "/holidays/india"
+    },
+    {
+      "id": "home-3",
+      "slot": "home",
+      "size": "lg",
+      "sort": 3,
+      "stamp": [
+        "JUST",
+        "MARRIED"
+      ],
+      "bg": "theme/honeymoon.jpg",
+      "photos": [
+        [
+          "dest/greece.jpg",
+          "Santorini, Greece"
+        ],
+        [
+          "dest/seychelles.jpg",
+          "Seychelles"
+        ]
+      ],
+      "title": "Honeymoons, planned around the two of you",
+      "subtitle": "Beach or mountains, India or abroad — private, romantic and stress-free.",
+      "link": "/honeymoon"
+    },
+    {
+      "id": "home-4",
+      "slot": "home",
+      "size": "lg",
+      "sort": 4,
+      "stamp": [
+        "VISA",
+        "DESK"
+      ],
+      "visual": "visa",
+      "bg": "dest/london.jpg",
+      "photos": [
+        [
+          "svc/visa.jpg",
+          "Passport, sorted"
+        ],
+        [
+          "dest/dubai.jpg",
+          "Dubai, UAE"
+        ]
+      ],
+      "title": "Visas done right the first time",
+      "subtitle": "Document checks, forms and appointments for 30+ countries — from our visa desk in Panchkula.",
+      "link": "/visa"
+    },
+    {
+      "id": "holidays",
+      "slot": "holidays",
+      "size": "sm",
+      "stamp": [
+        "EVERY",
+        "HOLIDAY"
+      ],
+      "bg": "dest/japan.jpg",
+      "photos": [
+        [
+          "dest/krabi.jpg",
+          "Krabi, Thailand"
+        ],
+        [
+          "dest/rajasthan.jpg",
+          "Rajasthan"
+        ]
+      ]
+    },
+    {
+      "id": "india",
+      "slot": "india",
+      "size": "md",
+      "stamp": [
+        "INCREDIBLE",
+        "INDIA"
+      ],
+      "bg": "dest/varanasi.jpg",
+      "photos": [
+        [
+          "dest/jaipur.jpg",
+          "Hawa Mahal, Jaipur"
+        ],
+        [
+          "dest/himachal-pradesh.jpg",
+          "Himachal Pradesh"
+        ]
+      ]
+    },
+    {
+      "id": "international",
+      "slot": "international",
+      "size": "md",
+      "stamp": [
+        "WORLD",
+        "TOURS"
+      ],
+      "bg": "dest/australia.jpg",
+      "photos": [
+        [
+          "dest/rome.jpg",
+          "Rome, Italy"
+        ],
+        [
+          "dest/singapore.jpg",
+          "Singapore"
+        ]
+      ]
+    },
+    {
+      "id": "honeymoon",
+      "slot": "honeymoon",
+      "size": "md",
+      "stamp": [
+        "JUST",
+        "MARRIED"
+      ],
+      "bg": "dest/greece.jpg",
+      "photos": [
+        [
+          "theme/honeymoon.jpg",
+          "Sunsets for two"
+        ],
+        [
+          "dest/mauritius.jpg",
+          "Mauritius"
+        ]
+      ]
+    },
+    {
+      "id": "group-tours",
+      "slot": "group-tours",
+      "size": "md",
+      "stamp": [
+        "GROUP",
+        "TOURS"
+      ],
+      "bg": "dest/egypt.jpg",
+      "photos": [
+        [
+          "dest/italy.jpg",
+          "Venice, Italy"
+        ],
+        [
+          "dest/bhutan.jpg",
+          "Bhutan"
+        ]
+      ]
+    },
+    {
+      "id": "customised",
+      "slot": "customised",
+      "size": "md",
+      "stamp": [
+        "YOUR",
+        "DATES"
+      ],
+      "bg": "dest/norway.jpg",
+      "photos": [
+        [
+          "dest/vietnam.jpg",
+          "Ha Long Bay, Vietnam"
+        ],
+        [
+          "svc/planner.jpg",
+          "Your plan, your pace"
+        ]
+      ]
+    },
+    {
+      "id": "deals",
+      "slot": "deals",
+      "size": "sm",
+      "stamp": [
+        "DEALS &",
+        "OFFERS"
+      ],
+      "bg": "dest/dubai.jpg",
+      "photos": [
+        [
+          "dest/andaman-and-nicobar.jpg",
+          "Andaman Islands"
+        ],
+        [
+          "dest/bali.jpg",
+          "Bali"
+        ]
+      ]
+    },
+    {
+      "id": "themes",
+      "slot": "themes",
+      "size": "md",
+      "stamp": [
+        "BY",
+        "THEME"
+      ],
+      "bg": "dest/munnar.jpg",
+      "photos": [
+        [
+          "theme/cruise.jpg",
+          "Life at sea"
+        ],
+        [
+          "dest/kenya.jpg",
+          "Safari, Kenya"
+        ]
+      ]
+    },
+    {
+      "id": "destinations",
+      "slot": "destinations",
+      "size": "md",
+      "stamp": [
+        "WHERE",
+        "NEXT?"
+      ],
+      "bg": "dest/new-zealand.jpg",
+      "photos": [
+        [
+          "dest/bhutan.jpg",
+          "Bhutan"
+        ],
+        [
+          "dest/london.jpg",
+          "London, UK"
+        ]
+      ]
+    },
+    {
+      "id": "plan",
+      "slot": "plan",
+      "size": "sm",
+      "stamp": [
+        "TAILOR",
+        "MADE"
+      ],
+      "bg": "dest/santorini.jpg",
+      "photos": [
+        [
+          "svc/planner.jpg",
+          "Planned by people"
+        ],
+        [
+          "svc/airport.jpg",
+          "Ready to fly"
+        ]
+      ]
+    },
+    {
+      "id": "visa",
+      "slot": "visa",
+      "size": "md",
+      "stamp": [
+        "VISA",
+        "DESK"
+      ],
+      "visual": "visa",
+      "bg": "dest/london.jpg",
+      "photos": [
+        [
+          "svc/visa.jpg",
+          "Passport, sorted"
+        ],
+        [
+          "dest/dubai.jpg",
+          "Dubai, UAE"
+        ]
+      ]
+    },
+    {
+      "id": "forex",
+      "slot": "forex",
+      "size": "md",
+      "stamp": [
+        "FOREX",
+        "₹ $ € £"
+      ],
+      "visual": "forex",
+      "bg": "dest/hong-kong.jpg",
+      "photos": [
+        [
+          "dest/london.jpg",
+          "London, UK"
+        ],
+        [
+          "dest/singapore.jpg",
+          "Singapore"
+        ]
+      ]
+    },
+    {
+      "id": "corporate",
+      "slot": "corporate",
+      "size": "md",
+      "stamp": [
+        "CORPORATE",
+        "& MICE"
+      ],
+      "bg": "dest/singapore.jpg",
+      "photos": [
+        [
+          "svc/corporate.jpg",
+          "Conferences"
+        ],
+        [
+          "svc/mice.jpg",
+          "Meetings & offsites"
+        ]
+      ]
+    },
+    {
+      "id": "insurance",
+      "slot": "insurance",
+      "size": "sm",
+      "stamp": [
+        "TRAVEL",
+        "COVERED"
+      ],
+      "visual": "shield",
+      "bg": "svc/airport.jpg",
+      "photos": [
+        [
+          "svc/insurance.jpg",
+          "Delays happen"
+        ],
+        [
+          "dest/switzerland.jpg",
+          "Covered, wherever"
+        ]
+      ]
+    },
+    {
+      "id": "about",
+      "slot": "about",
+      "size": "md",
+      "stamp": [
+        "PANCHKULA",
+        "HARYANA"
+      ],
+      "bg": "dest/himachal-pradesh.jpg",
+      "photos": [
+        [
+          "svc/planner.jpg",
+          "Real people, real plans"
+        ],
+        [
+          "svc/airport.jpg",
+          "Off you go"
+        ]
+      ]
+    },
+    {
+      "id": "contact",
+      "slot": "contact",
+      "size": "sm",
+      "stamp": [
+        "SAY",
+        "HELLO"
+      ],
+      "visual": "pin",
+      "bg": "dest/uttarakhand.jpg",
+      "photos": [
+        [
+          "svc/office.jpg",
+          "Drop by"
+        ],
+        [
+          "svc/planner.jpg",
+          "Plan together"
+        ]
+      ]
+    }
+  ]
+}

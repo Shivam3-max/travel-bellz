@@ -1,0 +1,147 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Jost:wght@500;600&family=Poppins:wght@600;700&display=block" rel="stylesheet">
+<style>
+  :root { --navy: #141c36; --navy2: #1d2847; --brand: #0f4ca4; --sun: #ffd60a; --coral: #f0533a; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: var(--w); height: var(--h); overflow: hidden; background: var(--navy); }
+  #stage { position: relative; width: var(--w); height: var(--h); overflow: hidden;
+    background: radial-gradient(120% 140% at 85% 20%, #24356a 0%, #182349 38%, #121a33 70%, #0e1529 100%); }
+  .bgphoto { position: absolute; inset: 0; background-size: cover; background-position: center; filter: saturate(1.18) contrast(1.06); }
+  
+  .m .tint { background: linear-gradient(180deg, rgba(14,21,41,.05) 0%, rgba(14,21,41,.35) 50%, rgba(14,21,41,.85) 100%), linear-gradient(90deg, rgba(14,21,41,.45), transparent 75%); }
+  .tint { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,21,41,.35) 0%, rgba(14,21,41,.12) 45%, rgba(14,21,41,.05) 62%, rgba(14,21,41,.3) 100%), linear-gradient(180deg, rgba(14,21,41,.25) 0%, transparent 30%, transparent 65%, rgba(14,21,41,.45) 100%); }
+  .glow { position: absolute; border-radius: 50%; filter: blur(60px); }
+  .dots { position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.16) 1.2px, transparent 1.3px); background-size: 26px 26px;
+    -webkit-mask-image: linear-gradient(90deg, transparent 35%, #000 75%); opacity: .55; }
+  svg.layer { position: absolute; inset: 0; }
+
+  .card { position: absolute; background: #fbfaf6; padding: 12px 12px 0; border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,.25), 0 30px 60px -18px rgba(0,0,0,.65), 0 12px 24px -10px rgba(0,0,0,.4); }
+  .card .ph { background-size: cover; background-position: center; border-radius: 3px; filter: saturate(1.12) contrast(1.04); }
+  .card .cap { font-family: 'Caveat', cursive; font-weight: 700; color: #2b3a63; font-size: 30px; line-height: 1; height: 50px; display: flex; align-items: center; padding-left: 4px; white-space: nowrap; }
+  .tape { position: absolute; width: 110px; height: 30px; background: rgba(255,214,10,.78); top: -14px; left: 50%; transform: translateX(-50%) rotate(-3deg);
+    box-shadow: 0 2px 6px rgba(0,0,0,.18); }
+
+  .stamp { position: absolute; }
+  .tag { position: absolute; font-family: 'Jost', sans-serif; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+
+  .fxcard { position: absolute; width: 400px; height: 252px; border-radius: 22px; padding: 26px 28px; color: #fff; overflow: hidden;
+    background: linear-gradient(135deg, #ffd60a 0%, #f5a700 45%, #f0533a 100%);
+    box-shadow: 0 30px 60px -18px rgba(0,0,0,.7), inset 0 1px 0 rgba(255,255,255,.5); font-family: 'Jost', sans-serif; }
+  .fxcard .chip { width: 54px; height: 42px; border-radius: 8px; background: linear-gradient(135deg,#f6e7b0,#c9a74a); margin-top: 26px; }
+  .fxcard .num { font-family: 'Poppins', sans-serif; letter-spacing: .18em; font-size: 22px; margin-top: 20px; color: #1d2847; font-weight: 600; }
+  .fxcard .lbl { font-size: 14px; letter-spacing: .2em; font-weight: 600; color: #1d2847; }
+  .fxcard .cur { position: absolute; right: 24px; bottom: 18px; font-family: 'Poppins'; font-weight: 700; font-size: 26px; color: rgba(29,40,71,.85); letter-spacing: .1em; }
+  .coin { position: absolute; border-radius: 50%; display: grid; place-items: center; font-family: 'Poppins', sans-serif; font-weight: 700; color: #1d2847;
+    background: radial-gradient(circle at 35% 30%, #fff6c2, #ffd60a 55%, #d9a800); box-shadow: 0 14px 28px -8px rgba(0,0,0,.6), inset 0 -4px 0 rgba(0,0,0,.12); }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+const cfg = JSON.parse(decodeURIComponent(location.hash.slice(1)));
+const W = cfg.w, H = cfg.h, mobile = !!cfg.mobile;
+document.documentElement.style.setProperty('--w', W + 'px');
+document.documentElement.style.setProperty('--h', H + 'px');
+const S = document.getElementById('stage');
+if (mobile) S.classList.add('m');
+const img = (p) => `url('${cfg.root}/${p}')`;
+const el = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); const n = t.content.firstChild; S.appendChild(n); return n; };
+const PLANE = 'M1565 521 C1560 510 1540 503 1520 502 L1503 502 L1460 430 L1442 430 L1465 502 L1400 507 L1378 480 L1365 480 L1372 512 L1365 515 L1365 525 L1372 528 L1365 558 L1378 558 L1400 532 L1465 538 L1440 612 L1458 612 L1503 542 L1520 542 C1540 541 1560 533 1565 521 Z';
+
+function stamp(x, y, r, rot, lines, color = '#ffd60a') {
+  const id = 'c' + Math.random().toString(36).slice(2);
+  const longest = Math.max(...lines.map((l) => l.length));
+  const fs = Math.min(r * 0.27, (r * 1.12) / (longest * 0.68));
+  el(`<svg class="stamp" style="left:${x - r}px;top:${y - r}px;transform:rotate(${rot}deg);filter:drop-shadow(0 8px 18px rgba(0,0,0,.45))" width="${r * 2}" height="${r * 2}" viewBox="0 0 ${r * 2} ${r * 2}">
+    <defs><path id="${id}" d="M ${r} ${r} m -${r * 0.78} 0 a ${r * 0.78} ${r * 0.78} 0 1 1 ${r * 1.56} 0 a ${r * 0.78} ${r * 0.78} 0 1 1 -${r * 1.56} 0"/></defs>
+    <circle cx="${r}" cy="${r}" r="${r - 3}" fill="rgba(20,28,54,.55)" stroke="${color}" stroke-width="4"/>
+    <circle cx="${r}" cy="${r}" r="${r * 0.66}" fill="none" stroke="${color}" stroke-width="2" stroke-dasharray="3 5"/>
+    <text font-family="Jost" font-weight="600" font-size="${r * 0.135}" fill="${color}">
+      <textPath href="#${id}" startOffset="0" textLength="${2 * Math.PI * r * 0.78 - r * 0.12}" lengthAdjust="spacing">TRAVEL BELLZ ✦ LIVE YOUR DREAMS ✦ PANCHKULA ✦</textPath></text>
+    <text x="${r}" y="${r - fs * 0.05}" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="${fs}" fill="${color}" letter-spacing="1">${lines[0]}</text>
+    <text x="${r}" y="${r + fs * 1.0}" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="${fs}" fill="${color}" letter-spacing="1">${lines[1] || ''}</text>
+  </svg>`);
+}
+
+function card(x, y, pw, ph, rot, [src, cap], tape = false) {
+  el(`<div class="card" style="left:${x}px;top:${y}px;transform:rotate(${rot}deg)">${tape ? '<div class="tape"></div>' : ''}
+    <div class="ph" style="width:${pw}px;height:${ph}px;background-image:${img(src)}"></div><div class="cap">${cap}</div></div>`);
+}
+
+// ---------- background ----------
+el(`<div class="bgphoto" style="background-image:${img(cfg.bg)}"></div>`);
+el(`<div class="tint"></div>`);
+el(`<div class="glow" style="width:700px;height:700px;right:${mobile ? -260 : 120}px;top:${-H * 0.45}px;background:rgba(255,214,10,.10)"></div>`);
+el(`<div class="glow" style="width:640px;height:640px;right:-200px;bottom:${-H * 0.6}px;background:rgba(37,99,214,.0)"></div>`);
+
+
+// globe meridians + flight path
+const gx = mobile ? W * 0.9 : W * 0.78, gy = H * 0.5, gr = mobile ? W * 0.7 : H * 1.05;
+let meridians = '';
+for (let i = 1; i <= 5; i++) meridians += `<ellipse cx="${gx}" cy="${gy}" rx="${gr * i / 5}" ry="${gr}" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="1.4"/>`;
+for (let i = -2; i <= 2; i++) meridians += `<ellipse cx="${gx}" cy="${gy + i * gr * 0.36}" rx="${gr * Math.sqrt(1 - (i * 0.36) ** 2)}" ry="${gr * 0.12}" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="1.2"/>`;
+
+const cyG = cfg.size === 'lg' ? H * 0.47 : H * 0.5;
+const kG = cfg.size === 'lg' ? 0.92 : cfg.size === 'md' ? 0.82 : 0.76;
+const X0G = 1260;
+const fp = mobile
+  ? { d: `M ${-40} ${H * 0.34} C ${W * 0.3} ${H * 0.12}, ${W * 0.45} ${H * 0.3}, ${W * 0.66} ${H * 0.1}`, px: W * 0.66, py: H * 0.1, ang: -34 }
+  : { d: `M ${X0G - 10 * kG} ${cyG + 230 * kG} C ${X0G - 110 * kG} ${cyG + 120 * kG}, ${X0G - 40 * kG} ${cyG - 40 * kG}, ${X0G - 80 * kG} ${cyG - 120 * kG}`, px: X0G - 80 * kG, py: cyG - 120 * kG, ang: -70 };
+el(`<svg class="layer" width="${W}" height="${H}">
+  <path d="${fp.d}" fill="none" stroke="rgba(255,214,10,.75)" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round"/>
+  <g transform="translate(${fp.px} ${fp.py}) rotate(${fp.ang}) scale(0.3) translate(-1465 -521)"><path d="${PLANE}" fill="#ffd60a"/></g>
+</svg>`);
+
+// ---------- collage ----------
+if (mobile) {
+  stamp(W - 150, 170, 112, -12, cfg.stamp);
+} else {
+  const k = kG, cy = cyG;
+  const X0 = X0G;
+  const P = cfg.photos;
+  const wrap = el(`<div style="position:absolute;left:${X0}px;top:${cy}px;transform-origin:0 0;transform:scale(${k})"></div>`);
+  // card C (back, upper right)
+  if (cfg.visual === 'forex') {
+    el(`<div class="fxcard" style="left:${X0 + 430}px;top:${cy - 300}px;transform:rotate(9deg)">
+      <div class="lbl">MULTI-CURRENCY FOREX CARD</div><div class="chip"></div><div class="num">5236 •••• •••• 2048</div><div class="cur">₹ $ € £</div></div>`);
+  }
+  card(X0, cy - 230, 480, 310, -4, P[0], true);   // card A (hero)
+  card(X0 + 440, cy - 80, 236, 270, 6, P[1]);      // card B (front right)
+  // re-parent into the scaled wrapper, keeping positions relative to X0/cy
+  [...S.querySelectorAll('.card, .fxcard')].forEach((c) => {
+    c.style.left = (parseFloat(c.style.left) - X0) + 'px';
+    c.style.top = (parseFloat(c.style.top) - cy) + 'px';
+    wrap.appendChild(c);
+  });
+  const sx = (dx) => X0 + dx * k, sy = (dy) => cy + dy * k;
+  if (cfg.visual === 'forex') {
+    [['$', 790, -40, 66], ['€', 720, 170, 54], ['£', -60, 120, 54], ['¥', 380, 220, 44]].forEach(([c, dx, dy, d]) =>
+      el(`<div class="coin" style="left:${sx(dx)}px;top:${sy(dy)}px;width:${d * k * 1.3}px;height:${d * k * 1.3}px;font-size:${d * k * 0.62}px">${c}</div>`));
+  }
+  if (cfg.visual === 'shield') {
+    el(`<svg style="position:absolute;left:${sx(560)}px;top:${sy(-300)}px;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55))" width="${150 * k}" height="${176 * k}" viewBox="0 0 150 176">
+      <path d="M75 4 L142 30 V84 C142 128 112 160 75 172 C38 160 8 128 8 84 V30 Z" fill="#ffd60a"/><path d="M75 20 L127 40 V84 C127 118 104 144 75 155 C46 144 23 118 23 84 V40 Z" fill="#1d2847"/>
+      <path d="M50 88 L68 106 L104 68" fill="none" stroke="#ffd60a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>`);
+  }
+  if (cfg.visual === 'pin') {
+    el(`<svg style="position:absolute;left:${sx(600)}px;top:${sy(-320)}px;filter:drop-shadow(0 18px 26px rgba(0,0,0,.55))" width="${120 * k}" height="${160 * k}" viewBox="0 0 120 160">
+      <path d="M60 4 C29 4 6 28 6 58 C6 98 60 154 60 154 C60 154 114 98 114 58 C114 28 91 4 60 4 Z" fill="#f0533a"/><circle cx="60" cy="58" r="22" fill="#fff"/></svg>`);
+  }
+  if (cfg.visual === 'visa') {
+    el(`<svg style="position:absolute;left:${sx(250)}px;top:${sy(20)}px;transform:rotate(-14deg);opacity:.9" width="${220 * k}" height="${96 * k}" viewBox="0 0 220 96">
+      <rect x="4" y="4" width="212" height="88" rx="10" fill="none" stroke="#f0533a" stroke-width="5"/><rect x="14" y="14" width="192" height="68" rx="6" fill="none" stroke="#f0533a" stroke-width="2"/>
+      <text x="110" y="50" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="28" fill="#f0533a" letter-spacing="3">CHECKED</text>
+      <text x="110" y="72" text-anchor="middle" font-family="Jost" font-weight="600" font-size="13" fill="#f0533a" letter-spacing="3">DOCUMENTS ✓ FORMS ✓</text></svg>`);
+  }
+  stamp(sx(cfg.size === 'sm' ? -10 : 20), sy(cfg.size === 'sm' ? -95 : -200), 88 * k, -12, cfg.stamp);
+}
+window.ready = Promise.all([document.fonts.ready, ...[[cfg.bg], ...cfg.photos].map(([p]) => { const i = new Image(); i.src = `${cfg.root}/${p}`; return i.decode().catch(() => { throw new Error('image failed: ' + p); }); })])
+  .then(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))).then(() => 'ok');
+</script>
+</body>
+</html>

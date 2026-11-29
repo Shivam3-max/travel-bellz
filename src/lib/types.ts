@@ -1,0 +1,30 @@
+export type City = { name: string; code?: string; country?: string; nights: number; state?: string; continent?: string };
+export type ClassPrice = { price: number; strike: number };
+export type Pkg = {
+  id: string; slug: string; name: string;
+  scope: 'india' | 'international'; tourType: 'group' | 'customised';
+  nights: number; days: number; country: string; state: string; countries: string[]; cities: City[];
+  themes: string[]; themeNames: string[]; months: string[]; hubs: string[];
+  price: number; strike: number; classes: Partial<Record<'standard' | 'value' | 'premium', ClassPrice>>;
+  rating: number; reviews: number; badge: string; offer: string; highlight: string;
+  incl: { flights: boolean; flightsOptional: boolean; hotels: boolean; sightseeing: boolean; meals: boolean; transfers: boolean; visa: boolean; tourManager: boolean; insurance: boolean };
+  dest: string[]; region: string; image: string; hasItinerary?: boolean; featured?: boolean; custom?: boolean; gallery?: string[];
+};
+export type Dest = { slug: string; name: string; kind: 'city' | 'state' | 'country' | 'region'; scope: 'india' | 'international'; parent: string; count: number; minPrice: number; image: string; featured?: boolean; intro?: string; rank?: number };
+export type Day = { day: number; city: string; title: string; html: string; meals: string; stay: string; image: string };
+export type PkgDetail = {
+  id: string;
+  inclusionsByClass: Record<string, Record<string, { included: boolean; items: string[] }>>;
+  itinerary?: Day[];
+  includes?: Record<string, string[]>;
+  excludes?: Record<string, string[]>;
+  thingsToNote?: string[];
+  validFrom?: string; validTo?: string;
+  childAges?: [number, number] | null;
+  sightseeing?: { name: string; city: string; about: string }[];
+  hotels?: Record<string, { name: string; city: string; stars: string | number; nights: number }[]>;
+  tourManager?: string;
+  gallery?: string[];
+};
+export type FacetRow = { value: string; count: number };
+export type Facets = Record<'scope' | 'type' | 'theme' | 'dur' | 'budget' | 'month' | 'incl' | 'hubs' | 'region', FacetRow[]>;

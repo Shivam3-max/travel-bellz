@@ -1,0 +1,63 @@
+# Travel Bellz — website
+
+Next.js 16 site for **Travel Bellz Private Limited** (Panchkula), authorised Thomas Cook India franchise partner.
+Strategy and sitemap: [docs/STRATEGY.md](docs/STRATEGY.md).
+
+## Run
+
+```bash
+npm install
+npm run dev      # http://localhost:3850
+```
+
+## Package data
+
+All holiday packages come from thomascook.in and are refreshed with two scripts:
+
+1. `node scripts/harvest.mjs srp` — loads Thomas Cook listing pages in headless Chrome and saves the package list to `data/raw/srp/`.
+   Use `SRP_LIST=data/raw/priority-srp3.txt` to limit it to region/state pages (recommended).
+2. `node scripts/harvest.mjs pdp` — loads each package page and saves itinerary, inclusions, hotels and notes to `data/raw/pdp/`.
+3. `npm run data` — compacts everything into `src/data/generated/*.json` and `data/packages/<id>.json`.
+
+The harvester is deliberately slow (1–2 tabs, 3–6 s pauses) and stops itself after 4 failures in a row.
+Thomas Cook's firewall blocks fast scraping — keep `WORKERS` at 1–2.
+
+## Images
+
+`node scripts/fetch-images.mjs` downloads **CC0 / public-domain** photos from Wikimedia Commons for every key in
+`data/image-queries.json` into `public/img/{dest,theme,svc}/`, renamed by destination. Sources are logged in
+`data/image-credits.json`. Grayscale or dull photos are rejected automatically. To replace a photo, drop your own
+`public/img/dest/<slug>.jpg` and run `npm run data`.
+
+**Hero banners are intentionally empty** (`HeroSlot` in `src/components/ui.tsx`) — add Travel Bellz's own creatives there.
+
+## Before launch — fill in
+
+- Contact details, logo, forex rates and visa pages are now managed in the admin panel (Site settings, Forex rates, Visa countries)
+- Confirm the WhatsApp number (set to the office phone for now)
+- Privacy policy and terms (placeholders)
+- Team and office photos on /about; Google Maps embed URL in Site settings
+- Enquiries are saved to the admin Leads section — connect an email/WhatsApp notification service before launch
+- Thomas Cook's approval for franchise wording and any use of its brand marks
+
+## Admin panel — http://localhost:3850/admin
+
+First visit opens **/admin/setup** to create the super admin (your own email + password). After that, sign in at /admin/login.
+
+| Section | What it controls |
+|---|---|
+| Dashboard | New leads, enquiries per day, pipeline, follow-ups due, catalogue stats, recent activity |
+| Leads & enquiries | Every website form / trip-planner submission + manual walk-in leads; status pipeline, owner, follow-up date, value, notes, call/WhatsApp/email buttons, CSV export |
+| Thomas Cook packages | Hide, feature on home page, override price/badge/offer, add day-wise itinerary, hotels, inclusions |
+| Our own packages | Build Travel Bellz packages (or copy a Thomas Cook one), draft/publish |
+| Destinations | Replace photos, write intros, pin to top |
+| Hero banners | Upload artwork for every page's empty banner slot; home page rotates; schedule start/end dates |
+| Visa countries | Add/edit visa pages, documents, processing time, service fee |
+| Forex rates | Indicative rates for converter & table |
+| Testimonials, FAQs, Media library | Content shown on the site |
+| Staff & roles | Super Admin / Manager / Travel Agent accounts |
+| Site settings | Phone, WhatsApp, email, address, map, socials, announcement bar, SEO |
+| Activity log, Data & sync | Audit trail, catalogue rebuild, database backup download |
+
+Data lives in `data/admin.db` (SQLite, built into Node) and uploads in `data/uploads/` — back both up. Both are git-ignored.
+Roles: **Agent** sees only Dashboard + their own/unassigned leads; **Manager** everything except staff, settings and sync.

@@ -1,0 +1,4464 @@
+{
+ "kerala": {
+  "group": "dest",
+  "q": [
+   "kerala backwaters houseboat",
+   "kerala landscape"
+  ],
+  "count": 1
+ },
+ "goa": {
+  "group": "dest",
+  "q": [
+   "goa beach india",
+   "goa"
+  ],
+  "count": 1
+ },
+ "rajasthan": {
+  "group": "dest",
+  "q": [
+   "jaipur palace",
+   "rajasthan fort"
+  ],
+  "count": 1
+ },
+ "himachal-pradesh": {
+  "group": "dest",
+  "q": [
+   "manali mountains",
+   "himachal pradesh"
+  ],
+  "count": 1
+ },
+ "jammu-and-kashmir": {
+  "group": "dest",
+  "q": [
+   "kashmir dal lake",
+   "kashmir valley"
+  ],
+  "count": 1
+ },
+ "ladakh": {
+  "group": "dest",
+  "q": [
+   "ladakh pangong lake",
+   "leh ladakh"
+  ],
+  "count": 1
+ },
+ "andaman-and-nicobar": {
+  "group": "dest",
+  "q": [
+   "havelock island beach",
+   "andaman beach"
+  ],
+  "count": 1
+ },
+ "north-east": {
+  "group": "dest",
+  "q": [
+   "meghalaya",
+   "sikkim mountains"
+  ],
+  "count": 1
+ },
+ "sikkim": {
+  "group": "dest",
+  "q": [
+   "gangtok sikkim",
+   "sikkim"
+  ],
+  "count": 1
+ },
+ "meghalaya": {
+  "group": "dest",
+  "q": [
+   "meghalaya waterfall",
+   "meghalaya"
+  ],
+  "count": 1
+ },
+ "uttarakhand": {
+  "group": "dest",
+  "q": [
+   "uttarakhand himalaya",
+   "rishikesh"
+  ],
+  "count": 1
+ },
+ "char-dham": {
+  "group": "dest",
+  "q": [
+   "kedarnath temple",
+   "badrinath"
+  ],
+  "count": 1
+ },
+ "karnataka": {
+  "group": "dest",
+  "q": [
+   "hampi",
+   "coorg"
+  ],
+  "count": 1
+ },
+ "coorg": {
+  "group": "dest",
+  "q": [
+   "coorg coffee plantation",
+   "coorg"
+  ],
+  "count": 1
+ },
+ "tamil-nadu": {
+  "group": "dest",
+  "q": [
+   "madurai temple",
+   "ooty"
+  ],
+  "count": 1
+ },
+ "ooty": {
+  "group": "dest",
+  "q": [
+   "ooty hills",
+   "nilgiri"
+  ],
+  "count": 1
+ },
+ "munnar": {
+  "group": "dest",
+  "q": [
+   "munnar tea plantation",
+   "munnar"
+  ],
+  "count": 1
+ },
+ "alleppey": {
+  "group": "dest",
+  "q": [
+   "alleppey houseboat",
+   "alappuzha backwaters"
+  ],
+  "count": 1
+ },
+ "gujarat": {
+  "group": "dest",
+  "q": [
+   "rann of kutch",
+   "gujarat"
+  ],
+  "count": 1
+ },
+ "rann-of-kutch": {
+  "group": "dest",
+  "q": [
+   "rann of kutch white desert",
+   "kutch"
+  ],
+  "count": 1
+ },
+ "agra": {
+  "group": "dest",
+  "q": [
+   "taj mahal agra",
+   "taj mahal"
+  ],
+  "count": 1
+ },
+ "delhi": {
+  "group": "dest",
+  "q": [
+   "india gate delhi",
+   "delhi"
+  ],
+  "count": 1
+ },
+ "varanasi": {
+  "group": "dest",
+  "q": [
+   "varanasi ghats",
+   "varanasi ganges"
+  ],
+  "count": 1
+ },
+ "amritsar": {
+  "group": "dest",
+  "q": [
+   "golden temple amritsar",
+   "amritsar"
+  ],
+  "count": 1
+ },
+ "shimla": {
+  "group": "dest",
+  "q": [
+   "shimla hill station",
+   "shimla"
+  ],
+  "count": 1
+ },
+ "manali": {
+  "group": "dest",
+  "q": [
+   "manali snow",
+   "manali"
+  ],
+  "count": 1
+ },
+ "darjeeling": {
+  "group": "dest",
+  "q": [
+   "darjeeling tea garden",
+   "darjeeling"
+  ],
+  "count": 1
+ },
+ "udaipur": {
+  "group": "dest",
+  "q": [
+   "udaipur lake palace",
+   "udaipur"
+  ],
+  "count": 1
+ },
+ "jaipur": {
+  "group": "dest",
+  "q": [
+   "jaipur hawa mahal",
+   "jaipur"
+  ],
+  "count": 1
+ },
+ "jaisalmer": {
+  "group": "dest",
+  "q": [
+   "jaisalmer desert",
+   "jaisalmer fort"
+  ],
+  "count": 1
+ },
+ "mumbai": {
+  "group": "dest",
+  "q": [
+   "mumbai gateway of india",
+   "mumbai"
+  ],
+  "count": 1
+ },
+ "odisha": {
+  "group": "dest",
+  "q": [
+   "konark sun temple",
+   "puri odisha"
+  ],
+  "count": 1
+ },
+ "madhya-pradesh": {
+  "group": "dest",
+  "q": [
+   "khajuraho temple",
+   "madhya pradesh"
+  ],
+  "count": 1
+ },
+ "lakshadweep": {
+  "group": "dest",
+  "q": [
+   "lakshadweep island",
+   "lakshadweep"
+  ],
+  "count": 1
+ },
+ "rishikesh": {
+  "group": "dest",
+  "q": [
+   "rishikesh laxman jhula",
+   "rishikesh"
+  ],
+  "count": 1
+ },
+ "srinagar": {
+  "group": "dest",
+  "q": [
+   "srinagar houseboat",
+   "srinagar"
+  ],
+  "count": 1
+ },
+ "gulmarg": {
+  "group": "dest",
+  "q": [
+   "gulmarg snow",
+   "gulmarg"
+  ],
+  "count": 1
+ },
+ "pondicherry": {
+  "group": "dest",
+  "q": [
+   "pondicherry",
+   "puducherry"
+  ],
+  "count": 1
+ },
+ "mysore": {
+  "group": "dest",
+  "q": [
+   "mysore palace",
+   "mysore"
+  ],
+  "count": 1
+ },
+ "kolkata": {
+  "group": "dest",
+  "q": [
+   "howrah bridge kolkata",
+   "kolkata"
+  ],
+  "count": 1
+ },
+ "hyderabad": {
+  "group": "dest",
+  "q": [
+   "charminar hyderabad",
+   "hyderabad"
+  ],
+  "count": 1
+ },
+ "andhra-pradesh": {
+  "group": "dest",
+  "q": [
+   "tirupati",
+   "andhra pradesh"
+  ],
+  "count": 1
+ },
+ "maharashtra": {
+  "group": "dest",
+  "q": [
+   "ajanta caves",
+   "maharashtra"
+  ],
+  "count": 1
+ },
+ "punjab": {
+  "group": "dest",
+  "q": [
+   "golden temple",
+   "punjab india"
+  ],
+  "count": 1
+ },
+ "arunachal-pradesh": {
+  "group": "dest",
+  "q": [
+   "tawang",
+   "arunachal pradesh"
+  ],
+  "count": 1
+ },
+ "assam": {
+  "group": "dest",
+  "q": [
+   "kaziranga",
+   "assam tea garden"
+  ],
+  "count": 1
+ },
+ "nainital": {
+  "group": "dest",
+  "q": [
+   "nainital lake",
+   "nainital"
+  ],
+  "count": 1
+ },
+ "mussoorie": {
+  "group": "dest",
+  "q": [
+   "mussoorie",
+   "mussoorie hills"
+  ],
+  "count": 1
+ },
+ "spiti": {
+  "group": "dest",
+  "q": [
+   "spiti valley",
+   "key monastery"
+  ],
+  "count": 1
+ },
+ "cordelia-cruise": {
+  "group": "dest",
+  "q": [
+   "cruise ship ocean",
+   "cruise ship"
+  ],
+  "count": 1
+ },
+ "dubai": {
+  "group": "dest",
+  "q": [
+   "dubai skyline",
+   "burj khalifa"
+  ],
+  "count": 1
+ },
+ "abu-dhabi": {
+  "group": "dest",
+  "q": [
+   "sheikh zayed mosque",
+   "abu dhabi"
+  ],
+  "count": 1
+ },
+ "europe": {
+  "group": "dest",
+  "q": [
+   "european old town",
+   "europe travel"
+  ],
+  "count": 1
+ },
+ "switzerland": {
+  "group": "dest",
+  "q": [
+   "swiss alps",
+   "switzerland lake"
+  ],
+  "count": 1
+ },
+ "france": {
+  "group": "dest",
+  "q": [
+   "eiffel tower paris",
+   "france"
+  ],
+  "count": 1
+ },
+ "paris": {
+  "group": "dest",
+  "q": [
+   "paris eiffel tower",
+   "paris"
+  ],
+  "count": 1
+ },
+ "italy": {
+  "group": "dest",
+  "q": [
+   "venice canal",
+   "italy"
+  ],
+  "count": 1
+ },
+ "rome": {
+  "group": "dest",
+  "q": [
+   "colosseum rome",
+   "rome"
+  ],
+  "count": 1
+ },
+ "venice": {
+  "group": "dest",
+  "q": [
+   "venice gondola",
+   "venice"
+  ],
+  "count": 1
+ },
+ "london": {
+  "group": "dest",
+  "q": [
+   "london tower bridge",
+   "london"
+  ],
+  "count": 1
+ },
+ "united-kingdom": {
+  "group": "dest",
+  "q": [
+   "london big ben",
+   "scotland highlands"
+  ],
+  "count": 1
+ },
+ "scotland": {
+  "group": "dest",
+  "q": [
+   "scotland highlands",
+   "edinburgh"
+  ],
+  "count": 1
+ },
+ "spain": {
+  "group": "dest",
+  "q": [
+   "barcelona sagrada familia",
+   "spain"
+  ],
+  "count": 1
+ },
+ "portugal": {
+  "group": "dest",
+  "q": [
+   "lisbon tram",
+   "portugal"
+  ],
+  "count": 1
+ },
+ "greece": {
+  "group": "dest",
+  "q": [
+   "santorini greece",
+   "greece"
+  ],
+  "count": 1
+ },
+ "santorini": {
+  "group": "dest",
+  "q": [
+   "santorini oia",
+   "santorini"
+  ],
+  "count": 1
+ },
+ "turkey": {
+  "group": "dest",
+  "q": [
+   "cappadocia balloons",
+   "istanbul mosque"
+  ],
+  "count": 1
+ },
+ "germany": {
+  "group": "dest",
+  "q": [
+   "neuschwanstein castle",
+   "germany"
+  ],
+  "count": 1
+ },
+ "austria": {
+  "group": "dest",
+  "q": [
+   "hallstatt",
+   "vienna"
+  ],
+  "count": 1
+ },
+ "netherlands": {
+  "group": "dest",
+  "q": [
+   "amsterdam canal",
+   "netherlands windmill"
+  ],
+  "count": 1
+ },
+ "scandinavia": {
+  "group": "dest",
+  "q": [
+   "norway fjord",
+   "scandinavia"
+  ],
+  "count": 1
+ },
+ "norway": {
+  "group": "dest",
+  "q": [
+   "norway fjord",
+   "norway"
+  ],
+  "count": 1
+ },
+ "iceland": {
+  "group": "dest",
+  "q": [
+   "iceland waterfall",
+   "iceland"
+  ],
+  "count": 1
+ },
+ "finland": {
+  "group": "dest",
+  "q": [
+   "lapland northern lights",
+   "finland"
+  ],
+  "count": 1
+ },
+ "czech-republic": {
+  "group": "dest",
+  "q": [
+   "prague old town",
+   "prague"
+  ],
+  "count": 1
+ },
+ "hungary": {
+  "group": "dest",
+  "q": [
+   "budapest parliament",
+   "budapest"
+  ],
+  "count": 1
+ },
+ "croatia": {
+  "group": "dest",
+  "q": [
+   "dubrovnik",
+   "croatia"
+  ],
+  "count": 1
+ },
+ "eastern-europe": {
+  "group": "dest",
+  "q": [
+   "prague",
+   "budapest"
+  ],
+  "count": 1
+ },
+ "thailand": {
+  "group": "dest",
+  "q": [
+   "thailand beach phi phi",
+   "thailand temple"
+  ],
+  "count": 1
+ },
+ "bangkok": {
+  "group": "dest",
+  "q": [
+   "bangkok temple",
+   "bangkok"
+  ],
+  "count": 1
+ },
+ "phuket": {
+  "group": "dest",
+  "q": [
+   "phuket beach",
+   "phuket"
+  ],
+  "count": 1
+ },
+ "pattaya": {
+  "group": "dest",
+  "q": [
+   "pattaya beach",
+   "pattaya"
+  ],
+  "count": 1
+ },
+ "krabi": {
+  "group": "dest",
+  "q": [
+   "krabi",
+   "railay beach"
+  ],
+  "count": 1
+ },
+ "singapore": {
+  "group": "dest",
+  "q": [
+   "singapore marina bay",
+   "singapore"
+  ],
+  "count": 1
+ },
+ "malaysia": {
+  "group": "dest",
+  "q": [
+   "kuala lumpur petronas",
+   "malaysia"
+  ],
+  "count": 1
+ },
+ "bali": {
+  "group": "dest",
+  "q": [
+   "bali temple",
+   "bali rice terrace"
+  ],
+  "count": 1
+ },
+ "indonesia": {
+  "group": "dest",
+  "q": [
+   "bali",
+   "indonesia"
+  ],
+  "count": 1
+ },
+ "vietnam": {
+  "group": "dest",
+  "q": [
+   "ha long bay",
+   "vietnam"
+  ],
+  "count": 1
+ },
+ "cambodia": {
+  "group": "dest",
+  "q": [
+   "angkor wat",
+   "cambodia"
+  ],
+  "count": 1
+ },
+ "japan": {
+  "group": "dest",
+  "q": [
+   "mount fuji",
+   "kyoto temple"
+  ],
+  "count": 1
+ },
+ "south-korea": {
+  "group": "dest",
+  "q": [
+   "seoul palace",
+   "south korea"
+  ],
+  "count": 1
+ },
+ "china": {
+  "group": "dest",
+  "q": [
+   "great wall of china",
+   "china"
+  ],
+  "count": 1
+ },
+ "hong-kong": {
+  "group": "dest",
+  "q": [
+   "hong kong skyline",
+   "hong kong"
+  ],
+  "count": 1
+ },
+ "maldives": {
+  "group": "dest",
+  "q": [
+   "maldives water villa",
+   "maldives"
+  ],
+  "count": 1
+ },
+ "mauritius": {
+  "group": "dest",
+  "q": [
+   "mauritius beach",
+   "mauritius"
+  ],
+  "count": 1
+ },
+ "seychelles": {
+  "group": "dest",
+  "q": [
+   "seychelles beach",
+   "seychelles"
+  ],
+  "count": 1
+ },
+ "sri-lanka": {
+  "group": "dest",
+  "q": [
+   "sri lanka sigiriya",
+   "sri lanka"
+  ],
+  "count": 1
+ },
+ "nepal": {
+  "group": "dest",
+  "q": [
+   "kathmandu",
+   "nepal himalaya"
+  ],
+  "count": 1
+ },
+ "bhutan": {
+  "group": "dest",
+  "q": [
+   "bhutan tigers nest",
+   "bhutan"
+  ],
+  "count": 1
+ },
+ "australia": {
+  "group": "dest",
+  "q": [
+   "sydney opera house",
+   "australia"
+  ],
+  "count": 1
+ },
+ "new-zealand": {
+  "group": "dest",
+  "q": [
+   "new zealand mountains lake",
+   "new zealand"
+  ],
+  "count": 1
+ },
+ "usa": {
+  "group": "dest",
+  "q": [
+   "new york skyline",
+   "usa"
+  ],
+  "count": 1
+ },
+ "america": {
+  "group": "dest",
+  "q": [
+   "grand canyon",
+   "usa road"
+  ],
+  "count": 1
+ },
+ "canada": {
+  "group": "dest",
+  "q": [
+   "banff lake",
+   "canada"
+  ],
+  "count": 1
+ },
+ "egypt": {
+  "group": "dest",
+  "q": [
+   "pyramids giza",
+   "egypt"
+  ],
+  "count": 1
+ },
+ "south-africa": {
+  "group": "dest",
+  "q": [
+   "cape town table mountain",
+   "south africa"
+  ],
+  "count": 1
+ },
+ "kenya": {
+  "group": "dest",
+  "q": [
+   "masai mara",
+   "kenya safari"
+  ],
+  "count": 1
+ },
+ "africa": {
+  "group": "dest",
+  "q": [
+   "african safari",
+   "africa wildlife"
+  ],
+  "count": 1
+ },
+ "tanzania": {
+  "group": "dest",
+  "q": [
+   "serengeti",
+   "tanzania"
+  ],
+  "count": 1
+ },
+ "morocco": {
+  "group": "dest",
+  "q": [
+   "marrakech",
+   "morocco"
+  ],
+  "count": 1
+ },
+ "jordan": {
+  "group": "dest",
+  "q": [
+   "petra jordan",
+   "jordan"
+  ],
+  "count": 1
+ },
+ "israel": {
+  "group": "dest",
+  "q": [
+   "jerusalem",
+   "israel"
+  ],
+  "count": 1
+ },
+ "south-america": {
+  "group": "dest",
+  "q": [
+   "machu picchu",
+   "south america"
+  ],
+  "count": 1
+ },
+ "peru": {
+  "group": "dest",
+  "q": [
+   "machu picchu",
+   "peru"
+  ],
+  "count": 1
+ },
+ "brazil": {
+  "group": "dest",
+  "q": [
+   "rio de janeiro",
+   "brazil"
+  ],
+  "count": 1
+ },
+ "russia": {
+  "group": "dest",
+  "q": [
+   "moscow red square",
+   "russia"
+  ],
+  "count": 1
+ },
+ "kazakhstan": {
+  "group": "dest",
+  "q": [
+   "almaty mountains",
+   "kazakhstan"
+  ],
+  "count": 1
+ },
+ "azerbaijan": {
+  "group": "dest",
+  "q": [
+   "baku",
+   "azerbaijan"
+  ],
+  "count": 1
+ },
+ "georgia": {
+  "group": "dest",
+  "q": [
+   "tbilisi",
+   "georgia caucasus"
+  ],
+  "count": 1
+ },
+ "uzbekistan": {
+  "group": "dest",
+  "q": [
+   "samarkand",
+   "uzbekistan"
+  ],
+  "count": 1
+ },
+ "oman": {
+  "group": "dest",
+  "q": [
+   "muscat oman",
+   "oman"
+  ],
+  "count": 1
+ },
+ "saudi-arabia": {
+  "group": "dest",
+  "q": [
+   "saudi arabia desert",
+   "riyadh"
+  ],
+  "count": 1
+ },
+ "philippines": {
+  "group": "dest",
+  "q": [
+   "philippines island",
+   "palawan"
+  ],
+  "count": 1
+ },
+ "taiwan": {
+  "group": "dest",
+  "q": [
+   "taipei",
+   "taiwan"
+  ],
+  "count": 1
+ },
+ "fiji": {
+  "group": "dest",
+  "q": [
+   "fiji island",
+   "fiji"
+  ],
+  "count": 1
+ },
+ "kailash-mansarovar": {
+  "group": "dest",
+  "q": [
+   "mount kailash",
+   "manasarovar"
+  ],
+  "count": 1
+ },
+ "cruise": {
+  "group": "theme",
+  "q": [
+   "cruise ship ocean",
+   "cruise"
+  ],
+  "count": 1
+ },
+ "alaska": {
+  "group": "dest",
+  "q": [
+   "alaska glacier",
+   "alaska"
+  ],
+  "count": 1
+ },
+ "honeymoon": {
+  "group": "theme",
+  "q": [
+   "couple beach sunset",
+   "romantic couple travel"
+  ],
+  "count": 1
+ },
+ "family": {
+  "group": "theme",
+  "q": [
+   "family vacation beach",
+   "family travel"
+  ],
+  "count": 1
+ },
+ "adventure": {
+  "group": "theme",
+  "q": [
+   "paragliding mountains",
+   "adventure travel"
+  ],
+  "count": 1
+ },
+ "pilgrimage": {
+  "group": "theme",
+  "q": [
+   "temple pilgrimage india",
+   "spiritual temple"
+  ],
+  "count": 1
+ },
+ "luxury": {
+  "group": "theme",
+  "q": [
+   "luxury resort pool",
+   "luxury hotel"
+  ],
+  "count": 1
+ },
+ "wildlife": {
+  "group": "theme",
+  "q": [
+   "tiger wildlife",
+   "safari wildlife"
+  ],
+  "count": 1
+ },
+ "beach": {
+  "group": "theme",
+  "q": [
+   "tropical beach",
+   "beach"
+  ],
+  "count": 1
+ },
+ "hill-station": {
+  "group": "theme",
+  "q": [
+   "hill station mist",
+   "mountain village"
+  ],
+  "count": 1
+ },
+ "group-tour": {
+  "group": "theme",
+  "q": [
+   "tourists group sightseeing",
+   "group travel"
+  ],
+  "count": 1
+ },
+ "customised": {
+  "group": "theme",
+  "q": [
+   "traveller planning map",
+   "travel planning"
+  ],
+  "count": 1
+ },
+ "weekend": {
+  "group": "theme",
+  "q": [
+   "weekend getaway road trip",
+   "road trip"
+  ],
+  "count": 1
+ },
+ "youth": {
+  "group": "theme",
+  "q": [
+   "friends travel",
+   "backpackers"
+  ],
+  "count": 1
+ },
+ "seniors": {
+  "group": "theme",
+  "q": [
+   "senior couple travel",
+   "elderly couple travel"
+  ],
+  "count": 1
+ },
+ "culture": {
+  "group": "theme",
+  "q": [
+   "cultural festival",
+   "heritage"
+  ],
+  "count": 1
+ },
+ "snow": {
+  "group": "theme",
+  "q": [
+   "snow mountains",
+   "winter snow"
+  ],
+  "count": 1
+ },
+ "festival": {
+  "group": "theme",
+  "q": [
+   "festival lights",
+   "festival"
+  ],
+  "count": 1
+ },
+ "visa": {
+  "group": "svc",
+  "q": [
+   "passport travel",
+   "passport"
+  ],
+  "count": 1
+ },
+ "forex": {
+  "group": "svc",
+  "q": [
+   "currency notes",
+   "money exchange"
+  ],
+  "count": 1
+ },
+ "forex-card": {
+  "group": "svc",
+  "q": [
+   "credit card travel",
+   "payment card"
+  ],
+  "count": 1
+ },
+ "corporate": {
+  "group": "svc",
+  "q": [
+   "business meeting",
+   "conference"
+  ],
+  "count": 1
+ },
+ "mice": {
+  "group": "svc",
+  "q": [
+   "conference hall event",
+   "event"
+  ],
+  "count": 1
+ },
+ "insurance": {
+  "group": "svc",
+  "q": [
+   "airport travel",
+   "travel safety"
+  ],
+  "count": 1
+ },
+ "money-transfer": {
+  "group": "svc",
+  "q": [
+   "money transfer",
+   "banking"
+  ],
+  "count": 1
+ },
+ "office": {
+  "group": "svc",
+  "q": [
+   "office desk",
+   "travel agency"
+  ],
+  "count": 1
+ },
+ "planner": {
+  "group": "svc",
+  "q": [
+   "travel planning laptop",
+   "planning trip"
+  ],
+  "count": 1
+ },
+ "airport": {
+  "group": "svc",
+  "q": [
+   "airport terminal",
+   "airplane"
+  ],
+  "count": 1
+ },
+ "students": {
+  "group": "svc",
+  "q": [
+   "students university",
+   "graduation"
+  ],
+  "count": 1
+ },
+ "team": {
+  "group": "svc",
+  "q": [
+   "team meeting office",
+   "teamwork"
+  ],
+  "count": 1
+ },
+ "tokyo": {
+  "group": "dest",
+  "q": [
+   "Tokyo landscape",
+   "Tokyo Japan",
+   "Tokyo"
+  ],
+  "count": 1
+ },
+ "united-arab-emirates": {
+  "group": "dest",
+  "q": [
+   "United Arab Emirates landscape",
+   "United Arab Emirates",
+   "United Arab Emirates"
+  ],
+  "count": 1
+ },
+ "melbourne": {
+  "group": "dest",
+  "q": [
+   "Melbourne landscape",
+   "Melbourne Australia",
+   "Melbourne"
+  ],
+  "count": 1
+ },
+ "sydney": {
+  "group": "dest",
+  "q": [
+   "Sydney landscape",
+   "Sydney Australia",
+   "Sydney"
+  ],
+  "count": 1
+ },
+ "kuala-lumpur": {
+  "group": "dest",
+  "q": [
+   "Kuala Lumpur landscape",
+   "Kuala Lumpur Malaysia",
+   "Kuala Lumpur"
+  ],
+  "count": 1
+ },
+ "osaka": {
+  "group": "dest",
+  "q": [
+   "Osaka landscape",
+   "Osaka Japan",
+   "Osaka"
+  ],
+  "count": 1
+ },
+ "hanoi": {
+  "group": "dest",
+  "q": [
+   "Hanoi landscape",
+   "Hanoi Vietnam",
+   "Hanoi"
+  ],
+  "count": 1
+ },
+ "ha-long-bay": {
+  "group": "dest",
+  "q": [
+   "Ha Long Bay landscape",
+   "Ha Long Bay Vietnam",
+   "Ha Long Bay"
+  ],
+  "count": 1
+ },
+ "zurich": {
+  "group": "dest",
+  "q": [
+   "Zurich landscape",
+   "Zurich Switzerland",
+   "Zurich"
+  ],
+  "count": 1
+ },
+ "helsinki": {
+  "group": "dest",
+  "q": [
+   "Helsinki landscape",
+   "Helsinki Finland",
+   "Helsinki"
+  ],
+  "count": 1
+ },
+ "sweden": {
+  "group": "dest",
+  "q": [
+   "Sweden landscape",
+   "Sweden",
+   "Sweden"
+  ],
+  "count": 1
+ },
+ "cairns": {
+  "group": "dest",
+  "q": [
+   "Cairns landscape",
+   "Cairns Australia",
+   "Cairns"
+  ],
+  "count": 1
+ },
+ "cape-town": {
+  "group": "dest",
+  "q": [
+   "Cape Town landscape",
+   "Cape Town South Africa",
+   "Cape Town"
+  ],
+  "count": 1
+ },
+ "baku": {
+  "group": "dest",
+  "q": [
+   "Baku landscape",
+   "Baku Azerbaijan",
+   "Baku"
+  ],
+  "count": 1
+ },
+ "west-bengal": {
+  "group": "dest",
+  "q": [
+   "West Bengal landscape",
+   "West Bengal",
+   "West Bengal"
+  ],
+  "count": 1
+ },
+ "gold-coast": {
+  "group": "dest",
+  "q": [
+   "Gold Coast landscape",
+   "Gold Coast Australia",
+   "Gold Coast"
+  ],
+  "count": 1
+ },
+ "usa-america": {
+  "group": "dest",
+  "q": [
+   "Usa America landscape",
+   "Usa America",
+   "Usa America"
+  ],
+  "count": 1
+ },
+ "oslo": {
+  "group": "dest",
+  "q": [
+   "Oslo landscape",
+   "Oslo Norway",
+   "Oslo"
+  ],
+  "count": 1
+ },
+ "seoul": {
+  "group": "dest",
+  "q": [
+   "Seoul landscape",
+   "Seoul South Korea",
+   "Seoul"
+  ],
+  "count": 1
+ },
+ "tbilisi": {
+  "group": "dest",
+  "q": [
+   "Tbilisi landscape",
+   "Tbilisi Georgia",
+   "Tbilisi"
+  ],
+  "count": 1
+ },
+ "jodhpur": {
+  "group": "dest",
+  "q": [
+   "Jodhpur landscape",
+   "Jodhpur Rajasthan",
+   "Jodhpur"
+  ],
+  "count": 1
+ },
+ "gangtok": {
+  "group": "dest",
+  "q": [
+   "Gangtok landscape",
+   "Gangtok West Bengal",
+   "Gangtok"
+  ],
+  "count": 1
+ },
+ "argentina": {
+  "group": "dest",
+  "q": [
+   "Argentina landscape",
+   "Argentina",
+   "Argentina"
+  ],
+  "count": 1
+ },
+ "buenos-aires": {
+  "group": "dest",
+  "q": [
+   "Buenos Aires landscape",
+   "Buenos Aires Argentina",
+   "Buenos Aires"
+  ],
+  "count": 1
+ },
+ "johannesburg": {
+  "group": "dest",
+  "q": [
+   "Johannesburg landscape",
+   "Johannesburg South Africa",
+   "Johannesburg"
+  ],
+  "count": 1
+ },
+ "nagoya": {
+  "group": "dest",
+  "q": [
+   "Nagoya landscape",
+   "Nagoya Japan",
+   "Nagoya"
+  ],
+  "count": 1
+ },
+ "chianciano-terme": {
+  "group": "dest",
+  "q": [
+   "Chianciano Terme landscape",
+   "Chianciano Terme Italy",
+   "Chianciano Terme"
+  ],
+  "count": 1
+ },
+ "denmark": {
+  "group": "dest",
+  "q": [
+   "Denmark landscape",
+   "Denmark",
+   "Denmark"
+  ],
+  "count": 1
+ },
+ "copenhagen": {
+  "group": "dest",
+  "q": [
+   "Copenhagen landscape",
+   "Copenhagen Denmark",
+   "Copenhagen"
+  ],
+  "count": 1
+ },
+ "stockholm": {
+  "group": "dest",
+  "q": [
+   "Stockholm landscape",
+   "Stockholm Sweden",
+   "Stockholm"
+  ],
+  "count": 1
+ },
+ "phu-quoc": {
+  "group": "dest",
+  "q": [
+   "Phu Quoc landscape",
+   "Phu Quoc Vietnam",
+   "Phu Quoc"
+  ],
+  "count": 1
+ },
+ "uttar-pradesh": {
+  "group": "dest",
+  "q": [
+   "Uttar Pradesh landscape",
+   "Uttar Pradesh",
+   "Uttar Pradesh"
+  ],
+  "count": 1
+ },
+ "kochi": {
+  "group": "dest",
+  "q": [
+   "Kochi landscape",
+   "Kochi Kerala",
+   "Kochi"
+  ],
+  "count": 1
+ },
+ "thekkady": {
+  "group": "dest",
+  "q": [
+   "Thekkady landscape",
+   "Thekkady Kerala",
+   "Thekkady"
+  ],
+  "count": 1
+ },
+ "port-blair": {
+  "group": "dest",
+  "q": [
+   "Port Blair landscape",
+   "Port Blair Andaman and Nicobar",
+   "Port Blair"
+  ],
+  "count": 1
+ },
+ "havelock-island": {
+  "group": "dest",
+  "q": [
+   "Havelock Island landscape",
+   "Havelock Island Andaman and Nicobar",
+   "Havelock Island"
+  ],
+  "count": 1
+ },
+ "manila": {
+  "group": "dest",
+  "q": [
+   "Manila landscape",
+   "Manila Philippines",
+   "Manila"
+  ],
+  "count": 1
+ },
+ "beijing": {
+  "group": "dest",
+  "q": [
+   "Beijing landscape",
+   "Beijing China",
+   "Beijing"
+  ],
+  "count": 1
+ },
+ "shanghai": {
+  "group": "dest",
+  "q": [
+   "Shanghai landscape",
+   "Shanghai China",
+   "Shanghai"
+  ],
+  "count": 1
+ },
+ "washington-d-c": {
+  "group": "dest",
+  "q": [
+   "Washington D C landscape",
+   "Washington D C Usa America",
+   "Washington D C"
+  ],
+  "count": 1
+ },
+ "harrisburg": {
+  "group": "dest",
+  "q": [
+   "Harrisburg landscape",
+   "Harrisburg Usa America",
+   "Harrisburg"
+  ],
+  "count": 1
+ },
+ "niagara-falls": {
+  "group": "dest",
+  "q": [
+   "Niagara Falls landscape",
+   "Niagara Falls Usa America",
+   "Niagara Falls"
+  ],
+  "count": 1
+ },
+ "auckland": {
+  "group": "dest",
+  "q": [
+   "Auckland landscape",
+   "Auckland New Zealand",
+   "Auckland"
+  ],
+  "count": 1
+ },
+ "queenstown": {
+  "group": "dest",
+  "q": [
+   "Queenstown landscape",
+   "Queenstown New Zealand",
+   "Queenstown"
+  ],
+  "count": 1
+ },
+ "christchurch": {
+  "group": "dest",
+  "q": [
+   "Christchurch landscape",
+   "Christchurch New Zealand",
+   "Christchurch"
+  ],
+  "count": 1
+ },
+ "rotorua": {
+  "group": "dest",
+  "q": [
+   "Rotorua landscape",
+   "Rotorua New Zealand",
+   "Rotorua"
+  ],
+  "count": 1
+ },
+ "eindhoven": {
+  "group": "dest",
+  "q": [
+   "Eindhoven landscape",
+   "Eindhoven Netherlands",
+   "Eindhoven"
+  ],
+  "count": 1
+ },
+ "seefeld": {
+  "group": "dest",
+  "q": [
+   "Seefeld landscape",
+   "Seefeld Austria",
+   "Seefeld"
+  ],
+  "count": 1
+ },
+ "vienna": {
+  "group": "dest",
+  "q": [
+   "Vienna landscape",
+   "Vienna Austria",
+   "Vienna"
+  ],
+  "count": 1
+ },
+ "da-nang": {
+  "group": "dest",
+  "q": [
+   "Da Nang landscape",
+   "Da Nang Vietnam",
+   "Da Nang"
+  ],
+  "count": 1
+ },
+ "bergen": {
+  "group": "dest",
+  "q": [
+   "Bergen landscape",
+   "Bergen Norway",
+   "Bergen"
+  ],
+  "count": 1
+ },
+ "kovalam": {
+  "group": "dest",
+  "q": [
+   "Kovalam landscape",
+   "Kovalam Kerala",
+   "Kovalam"
+  ],
+  "count": 1
+ },
+ "corbett": {
+  "group": "dest",
+  "q": [
+   "Corbett landscape",
+   "Corbett Uttarakhand",
+   "Corbett"
+  ],
+  "count": 1
+ },
+ "ubud": {
+  "group": "dest",
+  "q": [
+   "Ubud landscape",
+   "Ubud Indonesia",
+   "Ubud"
+  ],
+  "count": 1
+ },
+ "las-vegas": {
+  "group": "dest",
+  "q": [
+   "Las Vegas landscape",
+   "Las Vegas Usa America",
+   "Las Vegas"
+  ],
+  "count": 1
+ },
+ "los-angeles": {
+  "group": "dest",
+  "q": [
+   "Los Angeles landscape",
+   "Los Angeles Usa America",
+   "Los Angeles"
+  ],
+  "count": 1
+ },
+ "san-francisco": {
+  "group": "dest",
+  "q": [
+   "San Francisco landscape",
+   "San Francisco Usa America",
+   "San Francisco"
+  ],
+  "count": 1
+ },
+ "mossel-bay": {
+  "group": "dest",
+  "q": [
+   "Mossel Bay landscape",
+   "Mossel Bay South Africa",
+   "Mossel Bay"
+  ],
+  "count": 1
+ },
+ "padova": {
+  "group": "dest",
+  "q": [
+   "Padova landscape",
+   "Padova Italy",
+   "Padova"
+  ],
+  "count": 1
+ },
+ "lima": {
+  "group": "dest",
+  "q": [
+   "Lima landscape",
+   "Lima Peru",
+   "Lima"
+  ],
+  "count": 1
+ },
+ "cusco": {
+  "group": "dest",
+  "q": [
+   "Cusco landscape",
+   "Cusco Peru",
+   "Cusco"
+  ],
+  "count": 1
+ },
+ "hakone": {
+  "group": "dest",
+  "q": [
+   "Hakone landscape",
+   "Hakone Japan",
+   "Hakone"
+  ],
+  "count": 1
+ },
+ "kobe": {
+  "group": "dest",
+  "q": [
+   "Kobe landscape",
+   "Kobe Japan",
+   "Kobe"
+  ],
+  "count": 1
+ },
+ "busan": {
+  "group": "dest",
+  "q": [
+   "Busan landscape",
+   "Busan South Korea",
+   "Busan"
+  ],
+  "count": 1
+ },
+ "kuta": {
+  "group": "dest",
+  "q": [
+   "Kuta landscape",
+   "Kuta Indonesia",
+   "Kuta"
+  ],
+  "count": 1
+ },
+ "central-southern-switzerland": {
+  "group": "dest",
+  "q": [
+   "Central / Southern Switzerland landscape",
+   "Central / Southern Switzerland Switzerland",
+   "Central / Southern Switzerland"
+  ],
+  "count": 1
+ },
+ "new-jersey": {
+  "group": "dest",
+  "q": [
+   "New Jersey landscape",
+   "New Jersey Usa America",
+   "New Jersey"
+  ],
+  "count": 1
+ },
+ "istanbul": {
+  "group": "dest",
+  "q": [
+   "Istanbul landscape",
+   "Istanbul Turkey",
+   "Istanbul"
+  ],
+  "count": 1
+ },
+ "prague": {
+  "group": "dest",
+  "q": [
+   "Prague landscape",
+   "Prague Czech Republic",
+   "Prague"
+  ],
+  "count": 1
+ },
+ "budapest": {
+  "group": "dest",
+  "q": [
+   "Budapest landscape",
+   "Budapest Hungary",
+   "Budapest"
+  ],
+  "count": 1
+ },
+ "rhineland": {
+  "group": "dest",
+  "q": [
+   "Rhineland landscape",
+   "Rhineland Germany",
+   "Rhineland"
+  ],
+  "count": 1
+ },
+ "tashkent": {
+  "group": "dest",
+  "q": [
+   "Tashkent landscape",
+   "Tashkent Uzbekistan",
+   "Tashkent"
+  ],
+  "count": 1
+ },
+ "almaty": {
+  "group": "dest",
+  "q": [
+   "Almaty landscape",
+   "Almaty Kazakhstan",
+   "Almaty"
+  ],
+  "count": 1
+ },
+ "xian": {
+  "group": "dest",
+  "q": [
+   "Xian landscape",
+   "Xian China",
+   "Xian"
+  ],
+  "count": 1
+ },
+ "shillong": {
+  "group": "dest",
+  "q": [
+   "Shillong landscape",
+   "Shillong Arunachal Pradesh",
+   "Shillong"
+  ],
+  "count": 1
+ },
+ "cairo": {
+  "group": "dest",
+  "q": [
+   "Cairo landscape",
+   "Cairo Egypt",
+   "Cairo"
+  ],
+  "count": 1
+ },
+ "rio-de-janeiro": {
+  "group": "dest",
+  "q": [
+   "Rio De Janeiro landscape",
+   "Rio De Janeiro Brazil",
+   "Rio De Janeiro"
+  ],
+  "count": 1
+ },
+ "cappadocia": {
+  "group": "dest",
+  "q": [
+   "Cappadocia landscape",
+   "Cappadocia Turkey",
+   "Cappadocia"
+  ],
+  "count": 1
+ },
+ "rovaniemi": {
+  "group": "dest",
+  "q": [
+   "Rovaniemi landscape",
+   "Rovaniemi Finland",
+   "Rovaniemi"
+  ],
+  "count": 1
+ },
+ "cebu": {
+  "group": "dest",
+  "q": [
+   "Cebu landscape",
+   "Cebu Philippines",
+   "Cebu"
+  ],
+  "count": 1
+ },
+ "ho-chi-minh-city": {
+  "group": "dest",
+  "q": [
+   "Ho Chi Minh City landscape",
+   "Ho Chi Minh City Vietnam",
+   "Ho Chi Minh City"
+  ],
+  "count": 1
+ },
+ "hamamatsu": {
+  "group": "dest",
+  "q": [
+   "Hamamatsu landscape",
+   "Hamamatsu Japan",
+   "Hamamatsu"
+  ],
+  "count": 1
+ },
+ "guwahati": {
+  "group": "dest",
+  "q": [
+   "Guwahati landscape",
+   "Guwahati Arunachal Pradesh",
+   "Guwahati"
+  ],
+  "count": 1
+ },
+ "bangalore": {
+  "group": "dest",
+  "q": [
+   "Bangalore landscape",
+   "Bangalore Karnataka",
+   "Bangalore"
+  ],
+  "count": 1
+ },
+ "pelling": {
+  "group": "dest",
+  "q": [
+   "Pelling landscape",
+   "Pelling West Bengal",
+   "Pelling"
+  ],
+  "count": 1
+ },
+ "pahalgam": {
+  "group": "dest",
+  "q": [
+   "Pahalgam landscape",
+   "Pahalgam Jammu and Kashmir",
+   "Pahalgam"
+  ],
+  "count": 1
+ },
+ "madrid": {
+  "group": "dest",
+  "q": [
+   "Madrid landscape",
+   "Madrid Spain",
+   "Madrid"
+  ],
+  "count": 1
+ },
+ "barcelona": {
+  "group": "dest",
+  "q": [
+   "Barcelona landscape",
+   "Barcelona Spain",
+   "Barcelona"
+  ],
+  "count": 1
+ },
+ "florence": {
+  "group": "dest",
+  "q": [
+   "Florence landscape",
+   "Florence Italy",
+   "Florence"
+  ],
+  "count": 1
+ },
+ "geilo": {
+  "group": "dest",
+  "q": [
+   "Geilo landscape",
+   "Geilo Norway",
+   "Geilo"
+  ],
+  "count": 1
+ },
+ "ahmedabad": {
+  "group": "dest",
+  "q": [
+   "Ahmedabad landscape",
+   "Ahmedabad Gujarat",
+   "Ahmedabad"
+  ],
+  "count": 1
+ },
+ "kaziranga": {
+  "group": "dest",
+  "q": [
+   "Kaziranga landscape",
+   "Kaziranga Arunachal Pradesh",
+   "Kaziranga"
+  ],
+  "count": 1
+ },
+ "thinnakara-island": {
+  "group": "dest",
+  "q": [
+   "Thinnakara Island landscape",
+   "Thinnakara Island Lakshadweep",
+   "Thinnakara Island"
+  ],
+  "count": 1
+ },
+ "shirdi": {
+  "group": "dest",
+  "q": [
+   "Shirdi landscape",
+   "Shirdi Maharashtra",
+   "Shirdi"
+  ],
+  "count": 1
+ },
+ "central-switzerland": {
+  "group": "dest",
+  "q": [
+   "Central Switzerland landscape",
+   "Central Switzerland Switzerland",
+   "Central Switzerland"
+  ],
+  "count": 1
+ },
+ "ferrara": {
+  "group": "dest",
+  "q": [
+   "Ferrara landscape",
+   "Ferrara Italy",
+   "Ferrara"
+  ],
+  "count": 1
+ },
+ "iguassu": {
+  "group": "dest",
+  "q": [
+   "Iguassu landscape",
+   "Iguassu Brazil",
+   "Iguassu"
+  ],
+  "count": 1
+ },
+ "kruger": {
+  "group": "dest",
+  "q": [
+   "Kruger landscape",
+   "Kruger South Africa",
+   "Kruger"
+  ],
+  "count": 1
+ },
+ "reykjavik": {
+  "group": "dest",
+  "q": [
+   "Reykjavik landscape",
+   "Reykjavik Iceland",
+   "Reykjavik"
+  ],
+  "count": 1
+ },
+ "on-board-silja-or-viking": {
+  "group": "dest",
+  "q": [
+   "On board Silja OR Viking landscape",
+   "On board Silja OR Viking Finland",
+   "On board Silja OR Viking"
+  ],
+  "count": 1
+ },
+ "dwarka": {
+  "group": "dest",
+  "q": [
+   "Dwarka landscape",
+   "Dwarka Gujarat",
+   "Dwarka"
+  ],
+  "count": 1
+ },
+ "somnath": {
+  "group": "dest",
+  "q": [
+   "Somnath landscape",
+   "Somnath Gujarat",
+   "Somnath"
+  ],
+  "count": 1
+ },
+ "neil-island": {
+  "group": "dest",
+  "q": [
+   "Neil Island landscape",
+   "Neil Island Andaman and Nicobar",
+   "Neil Island"
+  ],
+  "count": 1
+ },
+ "chandigarh": {
+  "group": "dest",
+  "q": [
+   "Chandigarh landscape",
+   "Chandigarh",
+   "Chandigarh"
+  ],
+  "count": 1
+ },
+ "amman": {
+  "group": "dest",
+  "q": [
+   "Amman landscape",
+   "Amman Jordan",
+   "Amman"
+  ],
+  "count": 1
+ },
+ "petra": {
+  "group": "dest",
+  "q": [
+   "Petra landscape",
+   "Petra Jordan",
+   "Petra"
+  ],
+  "count": 1
+ },
+ "belgium": {
+  "group": "dest",
+  "q": [
+   "Belgium landscape",
+   "Belgium",
+   "Belgium"
+  ],
+  "count": 1
+ },
+ "amsterdam": {
+  "group": "dest",
+  "q": [
+   "Amsterdam landscape",
+   "Amsterdam Netherlands",
+   "Amsterdam"
+  ],
+  "count": 1
+ },
+ "brussels": {
+  "group": "dest",
+  "q": [
+   "Brussels landscape",
+   "Brussels Belgium",
+   "Brussels"
+  ],
+  "count": 1
+ },
+ "brisbane": {
+  "group": "dest",
+  "q": [
+   "Brisbane landscape",
+   "Brisbane Australia",
+   "Brisbane"
+  ],
+  "count": 1
+ },
+ "arezzo": {
+  "group": "dest",
+  "q": [
+   "Arezzo landscape",
+   "Arezzo Italy",
+   "Arezzo"
+  ],
+  "count": 1
+ },
+ "lisbon": {
+  "group": "dest",
+  "q": [
+   "Lisbon landscape",
+   "Lisbon Portugal",
+   "Lisbon"
+  ],
+  "count": 1
+ },
+ "mahe-island": {
+  "group": "dest",
+  "q": [
+   "Mahe Island landscape",
+   "Mahe Island Seychelles",
+   "Mahe Island"
+  ],
+  "count": 1
+ },
+ "innsbruck": {
+  "group": "dest",
+  "q": [
+   "Innsbruck landscape",
+   "Innsbruck Austria",
+   "Innsbruck"
+  ],
+  "count": 1
+ },
+ "narita": {
+  "group": "dest",
+  "q": [
+   "Narita landscape",
+   "Narita Japan",
+   "Narita"
+  ],
+  "count": 1
+ },
+ "jeju-island": {
+  "group": "dest",
+  "q": [
+   "Jeju Island landscape",
+   "Jeju Island South Korea",
+   "Jeju Island"
+  ],
+  "count": 1
+ },
+ "fjord-line-cruise": {
+  "group": "dest",
+  "q": [
+   "Fjord Line Cruise landscape",
+   "Fjord Line Cruise Norway",
+   "Fjord Line Cruise"
+  ],
+  "count": 1
+ },
+ "ujjain": {
+  "group": "dest",
+  "q": [
+   "Ujjain landscape",
+   "Ujjain Gujarat",
+   "Ujjain"
+  ],
+  "count": 1
+ },
+ "varkala": {
+  "group": "dest",
+  "q": [
+   "Varkala landscape",
+   "Varkala Kerala",
+   "Varkala"
+  ],
+  "count": 1
+ },
+ "dharamsala": {
+  "group": "dest",
+  "q": [
+   "Dharamsala landscape",
+   "Dharamsala Punjab",
+   "Dharamsala"
+  ],
+  "count": 1
+ },
+ "prayagraj": {
+  "group": "dest",
+  "q": [
+   "Prayagraj landscape",
+   "Prayagraj Uttar Pradesh",
+   "Prayagraj"
+  ],
+  "count": 1
+ },
+ "ayodhya": {
+  "group": "dest",
+  "q": [
+   "Ayodhya landscape",
+   "Ayodhya Uttar Pradesh",
+   "Ayodhya"
+  ],
+  "count": 1
+ },
+ "wayanad": {
+  "group": "dest",
+  "q": [
+   "Wayanad landscape",
+   "Wayanad Karnataka",
+   "Wayanad"
+  ],
+  "count": 1
+ },
+ "orissa": {
+  "group": "dest",
+  "q": [
+   "Orissa landscape",
+   "Orissa",
+   "Orissa"
+  ],
+  "count": 1
+ },
+ "puri": {
+  "group": "dest",
+  "q": [
+   "Puri landscape",
+   "Puri Orissa",
+   "Puri"
+  ],
+  "count": 1
+ },
+ "lonavala": {
+  "group": "dest",
+  "q": [
+   "Lonavala landscape",
+   "Lonavala Maharashtra",
+   "Lonavala"
+  ],
+  "count": 1
+ },
+ "nashik": {
+  "group": "dest",
+  "q": [
+   "Nashik landscape",
+   "Nashik Maharashtra",
+   "Nashik"
+  ],
+  "count": 1
+ },
+ "seminyak": {
+  "group": "dest",
+  "q": [
+   "Seminyak landscape",
+   "Seminyak Indonesia",
+   "Seminyak"
+  ],
+  "count": 1
+ },
+ "nile-cruise": {
+  "group": "dest",
+  "q": [
+   "Nile Cruise landscape",
+   "Nile Cruise Egypt",
+   "Nile Cruise"
+  ],
+  "count": 1
+ },
+ "langkawi": {
+  "group": "dest",
+  "q": [
+   "Langkawi landscape",
+   "Langkawi Malaysia",
+   "Langkawi"
+  ],
+  "count": 1
+ },
+ "johor-bahru": {
+  "group": "dest",
+  "q": [
+   "Johor Bahru landscape",
+   "Johor Bahru Malaysia",
+   "Johor Bahru"
+  ],
+  "count": 1
+ },
+ "dead-sea": {
+  "group": "dest",
+  "q": [
+   "Dead Sea landscape",
+   "Dead Sea Jordan",
+   "Dead Sea"
+  ],
+  "count": 1
+ },
+ "el-calafate": {
+  "group": "dest",
+  "q": [
+   "El Calafate landscape",
+   "El Calafate Argentina",
+   "El Calafate"
+  ],
+  "count": 1
+ },
+ "franz-josef": {
+  "group": "dest",
+  "q": [
+   " Franz Josef landscape",
+   " Franz Josef New Zealand",
+   " Franz Josef"
+  ],
+  "count": 1
+ },
+ "nairobi": {
+  "group": "dest",
+  "q": [
+   "Nairobi landscape",
+   "Nairobi Kenya",
+   "Nairobi"
+  ],
+  "count": 1
+ },
+ "masai-mara": {
+  "group": "dest",
+  "q": [
+   "Masai Mara landscape",
+   "Masai Mara Kenya",
+   "Masai Mara"
+  ],
+  "count": 1
+ },
+ "sacred-valley": {
+  "group": "dest",
+  "q": [
+   "Sacred Valley landscape",
+   "Sacred Valley Peru",
+   "Sacred Valley"
+  ],
+  "count": 1
+ },
+ "porto": {
+  "group": "dest",
+  "q": [
+   "Porto landscape",
+   "Porto Portugal",
+   "Porto"
+  ],
+  "count": 1
+ },
+ "seville": {
+  "group": "dest",
+  "q": [
+   "Seville landscape",
+   "Seville Spain",
+   "Seville"
+  ],
+  "count": 1
+ },
+ "oudtshoorn": {
+  "group": "dest",
+  "q": [
+   "Oudtshoorn landscape",
+   "Oudtshoorn South Africa",
+   "Oudtshoorn"
+  ],
+  "count": 1
+ },
+ "manchester": {
+  "group": "dest",
+  "q": [
+   "Manchester landscape",
+   "Manchester United Kingdom",
+   "Manchester"
+  ],
+  "count": 1
+ },
+ "strathclyde": {
+  "group": "dest",
+  "q": [
+   "Strathclyde landscape",
+   "Strathclyde Scotland",
+   "Strathclyde"
+  ],
+  "count": 1
+ },
+ "aberdeen": {
+  "group": "dest",
+  "q": [
+   "Aberdeen landscape",
+   "Aberdeen United Kingdom",
+   "Aberdeen"
+  ],
+  "count": 1
+ },
+ "birmingham": {
+  "group": "dest",
+  "q": [
+   "Birmingham landscape",
+   "Birmingham United Kingdom",
+   "Birmingham"
+  ],
+  "count": 1
+ },
+ "moscow": {
+  "group": "dest",
+  "q": [
+   "Moscow landscape",
+   "Moscow Russia",
+   "Moscow"
+  ],
+  "count": 1
+ },
+ "tromso": {
+  "group": "dest",
+  "q": [
+   "Tromso landscape",
+   "Tromso Norway",
+   "Tromso"
+  ],
+  "count": 1
+ },
+ "kiruna": {
+  "group": "dest",
+  "q": [
+   "Kiruna landscape",
+   "Kiruna Sweden",
+   "Kiruna"
+  ],
+  "count": 1
+ },
+ "savona": {
+  "group": "dest",
+  "q": [
+   "Savona landscape",
+   "Savona Italy",
+   "Savona"
+  ],
+  "count": 1
+ },
+ "valencia": {
+  "group": "dest",
+  "q": [
+   "Valencia landscape",
+   "Valencia Spain",
+   "Valencia"
+  ],
+  "count": 1
+ },
+ "antalya": {
+  "group": "dest",
+  "q": [
+   "Antalya landscape",
+   "Antalya Turkey",
+   "Antalya"
+  ],
+  "count": 1
+ },
+ "male": {
+  "group": "dest",
+  "q": [
+   "Male landscape",
+   "Male Maldives",
+   "Male"
+  ],
+  "count": 1
+ },
+ "gabala": {
+  "group": "dest",
+  "q": [
+   "Gabala landscape",
+   "Gabala Azerbaijan",
+   "Gabala"
+  ],
+  "count": 1
+ },
+ "danang": {
+  "group": "dest",
+  "q": [
+   "Danang landscape",
+   "Danang Vietnam",
+   "Danang"
+  ],
+  "count": 1
+ },
+ "poland": {
+  "group": "dest",
+  "q": [
+   "Poland landscape",
+   "Poland",
+   "Poland"
+  ],
+  "count": 1
+ },
+ "krakow": {
+  "group": "dest",
+  "q": [
+   "Krakow landscape",
+   "Krakow Poland",
+   "Krakow"
+  ],
+  "count": 1
+ },
+ "bhopal": {
+  "group": "dest",
+  "q": [
+   "Bhopal landscape",
+   "Bhopal Uttar Pradesh",
+   "Bhopal"
+  ],
+  "count": 1
+ },
+ "pench": {
+  "group": "dest",
+  "q": [
+   "Pench landscape",
+   "Pench Uttar Pradesh",
+   "Pench"
+  ],
+  "count": 1
+ },
+ "indore": {
+  "group": "dest",
+  "q": [
+   "Indore landscape",
+   "Indore Gujarat",
+   "Indore"
+  ],
+  "count": 1
+ },
+ "kumarakom": {
+  "group": "dest",
+  "q": [
+   "Kumarakom landscape",
+   "Kumarakom Kerala",
+   "Kumarakom"
+  ],
+  "count": 1
+ },
+ "dalhousie": {
+  "group": "dest",
+  "q": [
+   "Dalhousie landscape",
+   "Dalhousie Punjab",
+   "Dalhousie"
+  ],
+  "count": 1
+ },
+ "madurai": {
+  "group": "dest",
+  "q": [
+   "Madurai landscape",
+   "Madurai Andhra Pradesh",
+   "Madurai"
+  ],
+  "count": 1
+ },
+ "kanha": {
+  "group": "dest",
+  "q": [
+   "Kanha landscape",
+   "Kanha Madhya Pradesh",
+   "Kanha"
+  ],
+  "count": 1
+ },
+ "bhubaneswar": {
+  "group": "dest",
+  "q": [
+   "Bhubaneswar landscape",
+   "Bhubaneswar Orissa",
+   "Bhubaneswar"
+  ],
+  "count": 1
+ },
+ "mount-abu": {
+  "group": "dest",
+  "q": [
+   "Mount Abu landscape",
+   "Mount Abu Rajasthan",
+   "Mount Abu"
+  ],
+  "count": 1
+ },
+ "katra": {
+  "group": "dest",
+  "q": [
+   "Katra landscape",
+   "Katra Chandigarh",
+   "Katra"
+  ],
+  "count": 1
+ },
+ "haridwar": {
+  "group": "dest",
+  "q": [
+   "Haridwar landscape",
+   "Haridwar Uttarakhand",
+   "Haridwar"
+  ],
+  "count": 1
+ },
+ "bangaram": {
+  "group": "dest",
+  "q": [
+   "Bangaram landscape",
+   "Bangaram Lakshadweep",
+   "Bangaram"
+  ],
+  "count": 1
+ },
+ "gwalior": {
+  "group": "dest",
+  "q": [
+   "Gwalior landscape",
+   "Gwalior Madhya Pradesh",
+   "Gwalior"
+  ],
+  "count": 1
+ },
+ "kodaikanal": {
+  "group": "dest",
+  "q": [
+   "Kodaikanal landscape",
+   "Kodaikanal Tamil Nadu",
+   "Kodaikanal"
+  ],
+  "count": 1
+ },
+ "orlando": {
+  "group": "dest",
+  "q": [
+   "Orlando landscape",
+   "Orlando Usa America",
+   "Orlando"
+  ],
+  "count": 1
+ },
+ "ushuaia": {
+  "group": "dest",
+  "q": [
+   "Ushuaia landscape",
+   "Ushuaia Argentina",
+   "Ushuaia"
+  ],
+  "count": 1
+ },
+ "mexico": {
+  "group": "dest",
+  "q": [
+   "Mexico landscape",
+   "Mexico",
+   "Mexico"
+  ],
+  "count": 1
+ },
+ "cancun": {
+  "group": "dest",
+  "q": [
+   "Cancun landscape",
+   "Cancun Mexico",
+   "Cancun"
+  ],
+  "count": 1
+ },
+ "ras-al-khaimah": {
+  "group": "dest",
+  "q": [
+   "Ras Al Khaimah landscape",
+   "Ras Al Khaimah United Arab Emirates",
+   "Ras Al Khaimah"
+  ],
+  "count": 1
+ },
+ "praslin-island": {
+  "group": "dest",
+  "q": [
+   "Praslin Island landscape",
+   "Praslin Island Seychelles",
+   "Praslin Island"
+  ],
+  "count": 1
+ },
+ "genting-dream-cruise": {
+  "group": "dest",
+  "q": [
+   "Genting Dream Cruise landscape",
+   "Genting Dream Cruise Singapore",
+   "Genting Dream Cruise"
+  ],
+  "count": 1
+ },
+ "lake-naivasha": {
+  "group": "dest",
+  "q": [
+   "Lake Naivasha landscape",
+   "Lake Naivasha Kenya",
+   "Lake Naivasha"
+  ],
+  "count": 1
+ },
+ "st-petersburg": {
+  "group": "dest",
+  "q": [
+   "St Petersburg landscape",
+   "St Petersburg Russia",
+   "St Petersburg"
+  ],
+  "count": 1
+ },
+ "basel": {
+  "group": "dest",
+  "q": [
+   "Basel landscape",
+   "Basel Switzerland",
+   "Basel"
+  ],
+  "count": 1
+ },
+ "laax": {
+  "group": "dest",
+  "q": [
+   "Laax landscape",
+   "Laax Switzerland",
+   "Laax"
+  ],
+  "count": 1
+ },
+ "milan": {
+  "group": "dest",
+  "q": [
+   "Milan landscape",
+   "Milan Italy",
+   "Milan"
+  ],
+  "count": 1
+ },
+ "athens": {
+  "group": "dest",
+  "q": [
+   "Athens landscape",
+   "Athens Greece",
+   "Athens"
+  ],
+  "count": 1
+ },
+ "siem-reap": {
+  "group": "dest",
+  "q": [
+   "Siem Reap landscape",
+   "Siem Reap Cambodia",
+   "Siem Reap"
+  ],
+  "count": 1
+ },
+ "haneda": {
+  "group": "dest",
+  "q": [
+   "Haneda landscape",
+   "Haneda Japan",
+   "Haneda"
+  ],
+  "count": 1
+ },
+ "kusadasi": {
+  "group": "dest",
+  "q": [
+   "Kusadasi landscape",
+   "Kusadasi Turkey",
+   "Kusadasi"
+  ],
+  "count": 1
+ },
+ "berlin": {
+  "group": "dest",
+  "q": [
+   "Berlin landscape",
+   "Berlin Germany",
+   "Berlin"
+  ],
+  "count": 1
+ },
+ "zadar": {
+  "group": "dest",
+  "q": [
+   "Zadar landscape",
+   "Zadar Croatia",
+   "Zadar"
+  ],
+  "count": 1
+ },
+ "granada": {
+  "group": "dest",
+  "q": [
+   "Granada landscape",
+   "Granada Spain",
+   "Granada"
+  ],
+  "count": 1
+ },
+ "thiruvananthapuram": {
+  "group": "dest",
+  "q": [
+   "Thiruvananthapuram landscape",
+   "Thiruvananthapuram Kerala",
+   "Thiruvananthapuram"
+  ],
+  "count": 1
+ },
+ "dirang": {
+  "group": "dest",
+  "q": [
+   "Dirang landscape",
+   "Dirang Arunachal Pradesh",
+   "Dirang"
+  ],
+  "count": 1
+ },
+ "tawang": {
+  "group": "dest",
+  "q": [
+   "Tawang landscape",
+   "Tawang Arunachal Pradesh",
+   "Tawang"
+  ],
+  "count": 1
+ },
+ "bomdila": {
+  "group": "dest",
+  "q": [
+   "Bomdila landscape",
+   "Bomdila Arunachal Pradesh",
+   "Bomdila"
+  ],
+  "count": 1
+ },
+ "bodhgaya": {
+  "group": "dest",
+  "q": [
+   "Bodhgaya landscape",
+   "Bodhgaya Uttar Pradesh",
+   "Bodhgaya"
+  ],
+  "count": 1
+ },
+ "chikmagalur": {
+  "group": "dest",
+  "q": [
+   "Chikmagalur landscape",
+   "Chikmagalur Karnataka",
+   "Chikmagalur"
+  ],
+  "count": 1
+ },
+ "coimbatore": {
+  "group": "dest",
+  "q": [
+   "Coimbatore landscape",
+   "Coimbatore Karnataka",
+   "Coimbatore"
+  ],
+  "count": 1
+ },
+ "orchha": {
+  "group": "dest",
+  "q": [
+   "Orchha landscape",
+   "Orchha Madhya Pradesh",
+   "Orchha"
+  ],
+  "count": 1
+ },
+ "dottingen": {
+  "group": "dest",
+  "q": [
+   "Dottingen landscape",
+   "Dottingen Switzerland",
+   "Dottingen"
+  ],
+  "count": 1
+ },
+ "sun-city": {
+  "group": "dest",
+  "q": [
+   "Sun City landscape",
+   "Sun City South Africa",
+   "Sun City"
+  ],
+  "count": 1
+ },
+ "lake-geneva-region": {
+  "group": "dest",
+  "q": [
+   "Lake Geneva Region landscape",
+   "Lake Geneva Region Switzerland",
+   "Lake Geneva Region"
+  ],
+  "count": 1
+ },
+ "antarctica-cruise": {
+  "group": "dest",
+  "q": [
+   "Antarctica Cruise landscape",
+   "Antarctica Cruise Argentina",
+   "Antarctica Cruise"
+  ],
+  "count": 1
+ },
+ "glacier-region": {
+  "group": "dest",
+  "q": [
+   "Glacier Region landscape",
+   "Glacier Region New Zealand",
+   "Glacier Region"
+  ],
+  "count": 1
+ },
+ "costa-cruise": {
+  "group": "dest",
+  "q": [
+   "Costa Cruise landscape",
+   "Costa Cruise Italy",
+   "Costa Cruise"
+  ],
+  "count": 1
+ },
+ "stokmarknes": {
+  "group": "dest",
+  "q": [
+   "Stokmarknes landscape",
+   "Stokmarknes Norway",
+   "Stokmarknes"
+  ],
+  "count": 1
+ },
+ "narvik": {
+  "group": "dest",
+  "q": [
+   "Narvik landscape",
+   "Narvik Norway",
+   "Narvik"
+  ],
+  "count": 1
+ },
+ "engelberg": {
+  "group": "dest",
+  "q": [
+   "Engelberg landscape",
+   "Engelberg Switzerland",
+   "Engelberg"
+  ],
+  "count": 1
+ },
+ "puerto-princesa": {
+  "group": "dest",
+  "q": [
+   "Puerto Princesa landscape",
+   "Puerto Princesa Philippines",
+   "Puerto Princesa"
+  ],
+  "count": 1
+ },
+ "el-nido": {
+  "group": "dest",
+  "q": [
+   "El Nido landscape",
+   "El Nido Philippines",
+   "El Nido"
+  ],
+  "count": 1
+ },
+ "fes": {
+  "group": "dest",
+  "q": [
+   "Fes landscape",
+   "Fes Morocco",
+   "Fes"
+  ],
+  "count": 1
+ },
+ "casablanca": {
+  "group": "dest",
+  "q": [
+   "Casablanca landscape",
+   "Casablanca Morocco",
+   "Casablanca"
+  ],
+  "count": 1
+ },
+ "tangier": {
+  "group": "dest",
+  "q": [
+   "Tangier landscape",
+   "Tangier Morocco",
+   "Tangier"
+  ],
+  "count": 1
+ },
+ "phnom-penh": {
+  "group": "dest",
+  "q": [
+   "Phnom Penh landscape",
+   "Phnom Penh Cambodia",
+   "Phnom Penh"
+  ],
+  "count": 1
+ },
+ "jakarta": {
+  "group": "dest",
+  "q": [
+   "Jakarta landscape",
+   "Jakarta Indonesia",
+   "Jakarta"
+  ],
+  "count": 1
+ },
+ "zhangjiajie": {
+  "group": "dest",
+  "q": [
+   "Zhangjiajie landscape",
+   "Zhangjiajie China",
+   "Zhangjiajie"
+  ],
+  "count": 1
+ },
+ "kyoto": {
+  "group": "dest",
+  "q": [
+   "Kyoto landscape",
+   "Kyoto Japan",
+   "Kyoto"
+  ],
+  "count": 1
+ },
+ "dubrovnik": {
+  "group": "dest",
+  "q": [
+   "Dubrovnik landscape",
+   "Dubrovnik Croatia",
+   "Dubrovnik"
+  ],
+  "count": 1
+ },
+ "sasan-gir": {
+  "group": "dest",
+  "q": [
+   "Sasan Gir landscape",
+   "Sasan Gir Gujarat",
+   "Sasan Gir"
+  ],
+  "count": 1
+ },
+ "kevadia": {
+  "group": "dest",
+  "q": [
+   "Kevadia landscape",
+   "Kevadia Gujarat",
+   "Kevadia"
+  ],
+  "count": 1
+ },
+ "kollam": {
+  "group": "dest",
+  "q": [
+   "Kollam landscape",
+   "Kollam Kerala",
+   "Kollam"
+  ],
+  "count": 1
+ },
+ "tirupati": {
+  "group": "dest",
+  "q": [
+   "Tirupati landscape",
+   "Tirupati Andhra Pradesh",
+   "Tirupati"
+  ],
+  "count": 1
+ },
+ "tezpur": {
+  "group": "dest",
+  "q": [
+   "Tezpur landscape",
+   "Tezpur Arunachal Pradesh",
+   "Tezpur"
+  ],
+  "count": 1
+ },
+ "kathmandu": {
+  "group": "dest",
+  "q": [
+   "Kathmandu landscape",
+   "Kathmandu Nepal",
+   "Kathmandu"
+  ],
+  "count": 1
+ },
+ "bandhavgarh": {
+  "group": "dest",
+  "q": [
+   "Bandhavgarh landscape",
+   "Bandhavgarh Madhya Pradesh",
+   "Bandhavgarh"
+  ],
+  "count": 1
+ },
+ "jabalpur": {
+  "group": "dest",
+  "q": [
+   "Jabalpur landscape",
+   "Jabalpur Madhya Pradesh",
+   "Jabalpur"
+  ],
+  "count": 1
+ },
+ "bihar": {
+  "group": "dest",
+  "q": [
+   "Bihar landscape",
+   "Bihar",
+   "Bihar"
+  ],
+  "count": 1
+ },
+ "bekal": {
+  "group": "dest",
+  "q": [
+   "Bekal landscape",
+   "Bekal Karnataka",
+   "Bekal"
+  ],
+  "count": 1
+ },
+ "sonamarg": {
+  "group": "dest",
+  "q": [
+   "Sonamarg landscape",
+   "Sonamarg Jammu and Kashmir",
+   "Sonamarg"
+  ],
+  "count": 1
+ },
+ "pachmarhi": {
+  "group": "dest",
+  "q": [
+   "Pachmarhi landscape",
+   "Pachmarhi Madhya Pradesh",
+   "Pachmarhi"
+  ],
+  "count": 1
+ },
+ "khajuraho": {
+  "group": "dest",
+  "q": [
+   "Khajuraho landscape",
+   "Khajuraho Madhya Pradesh",
+   "Khajuraho"
+  ],
+  "count": 1
+ },
+ "aurangabad": {
+  "group": "dest",
+  "q": [
+   "Aurangabad landscape",
+   "Aurangabad Maharashtra",
+   "Aurangabad"
+  ],
+  "count": 1
+ },
+ "mahabaleshwar": {
+  "group": "dest",
+  "q": [
+   "Mahabaleshwar landscape",
+   "Mahabaleshwar Maharashtra",
+   "Mahabaleshwar"
+  ],
+  "count": 1
+ },
+ "nepalganj": {
+  "group": "dest",
+  "q": [
+   "Nepalganj landscape",
+   "Nepalganj Nepal",
+   "Nepalganj"
+  ],
+  "count": 1
+ },
+ "edinburgh": {
+  "group": "dest",
+  "q": [
+   "Edinburgh landscape",
+   "Edinburgh United Kingdom",
+   "Edinburgh"
+  ],
+  "count": 1
+ },
+ "salzburg": {
+  "group": "dest",
+  "q": [
+   "Salzburg landscape",
+   "Salzburg Austria",
+   "Salzburg"
+  ],
+  "count": 1
+ },
+ "murmansk": {
+  "group": "dest",
+  "q": [
+   "Murmansk landscape",
+   "Murmansk Russia",
+   "Murmansk"
+  ],
+  "count": 1
+ },
+ "merida": {
+  "group": "dest",
+  "q": [
+   "Merida landscape",
+   "Merida Mexico",
+   "Merida"
+  ],
+  "count": 1
+ },
+ "valladolid": {
+  "group": "dest",
+  "q": [
+   "Valladolid landscape",
+   "Valladolid Mexico",
+   "Valladolid"
+  ],
+  "count": 1
+ },
+ "panama": {
+  "group": "dest",
+  "q": [
+   "Panama landscape",
+   "Panama",
+   "Panama"
+  ],
+  "count": 1
+ },
+ "panama-city": {
+  "group": "dest",
+  "q": [
+   "Panama City landscape",
+   "Panama City Panama",
+   "Panama City"
+  ],
+  "count": 1
+ },
+ "knysna": {
+  "group": "dest",
+  "q": [
+   "Knysna landscape",
+   "Knysna South Africa",
+   "Knysna"
+  ],
+  "count": 1
+ },
+ "vicenza": {
+  "group": "dest",
+  "q": [
+   "Vicenza landscape",
+   "Vicenza Italy",
+   "Vicenza"
+  ],
+  "count": 1
+ },
+ "montreux": {
+  "group": "dest",
+  "q": [
+   "Montreux landscape",
+   "Montreux Switzerland",
+   "Montreux"
+  ],
+  "count": 1
+ },
+ "st-moritz": {
+  "group": "dest",
+  "q": [
+   "St. Moritz landscape",
+   "St. Moritz Switzerland",
+   "St. Moritz"
+  ],
+  "count": 1
+ },
+ "lausanne": {
+  "group": "dest",
+  "q": [
+   "Lausanne landscape",
+   "Lausanne Switzerland",
+   "Lausanne"
+  ],
+  "count": 1
+ },
+ "ireland": {
+  "group": "dest",
+  "q": [
+   "Ireland landscape",
+   "Ireland",
+   "Ireland"
+  ],
+  "count": 1
+ },
+ "belfast": {
+  "group": "dest",
+  "q": [
+   "Belfast landscape",
+   "Belfast Ireland",
+   "Belfast"
+  ],
+  "count": 1
+ },
+ "galway": {
+  "group": "dest",
+  "q": [
+   "Galway landscape",
+   "Galway Ireland",
+   "Galway"
+  ],
+  "count": 1
+ },
+ "dublin": {
+  "group": "dest",
+  "q": [
+   "Dublin landscape",
+   "Dublin Ireland",
+   "Dublin"
+  ],
+  "count": 1
+ },
+ "rabat": {
+  "group": "dest",
+  "q": [
+   "Rabat landscape",
+   "Rabat Morocco",
+   "Rabat"
+  ],
+  "count": 1
+ },
+ "marrakesh": {
+  "group": "dest",
+  "q": [
+   "Marrakesh landscape",
+   "Marrakesh Morocco",
+   "Marrakesh"
+  ],
+  "count": 1
+ },
+ "wadi-rum": {
+  "group": "dest",
+  "q": [
+   "Wadi Rum landscape",
+   "Wadi Rum Jordan",
+   "Wadi Rum"
+  ],
+  "count": 1
+ },
+ "muscat": {
+  "group": "dest",
+  "q": [
+   "Muscat landscape",
+   "Muscat Oman",
+   "Muscat"
+  ],
+  "count": 1
+ },
+ "koh-samui": {
+  "group": "dest",
+  "q": [
+   "Koh Samui landscape",
+   "Koh Samui Thailand",
+   "Koh Samui"
+  ],
+  "count": 1
+ },
+ "laos": {
+  "group": "dest",
+  "q": [
+   "Laos landscape",
+   "Laos",
+   "Laos"
+  ],
+  "count": 1
+ },
+ "luang-prabang": {
+  "group": "dest",
+  "q": [
+   "Luang Prabang landscape",
+   "Luang Prabang Laos",
+   "Luang Prabang"
+  ],
+  "count": 1
+ },
+ "yogyakarta": {
+  "group": "dest",
+  "q": [
+   "Yogyakarta landscape",
+   "Yogyakarta Indonesia",
+   "Yogyakarta"
+  ],
+  "count": 1
+ },
+ "samarkand": {
+  "group": "dest",
+  "q": [
+   "Samarkand landscape",
+   "Samarkand Uzbekistan",
+   "Samarkand"
+  ],
+  "count": 1
+ },
+ "bukhara": {
+  "group": "dest",
+  "q": [
+   "Bukhara landscape",
+   "Bukhara Uzbekistan",
+   "Bukhara"
+  ],
+  "count": 1
+ },
+ "macau": {
+  "group": "dest",
+  "q": [
+   "Macau landscape",
+   "Macau China",
+   "Macau"
+  ],
+  "count": 1
+ },
+ "sapporo": {
+  "group": "dest",
+  "q": [
+   "Sapporo landscape",
+   "Sapporo Japan",
+   "Sapporo"
+  ],
+  "count": 1
+ },
+ "armenia": {
+  "group": "dest",
+  "q": [
+   "Armenia landscape",
+   "Armenia",
+   "Armenia"
+  ],
+  "count": 1
+ },
+ "yerevan": {
+  "group": "dest",
+  "q": [
+   "Yerevan landscape",
+   "Yerevan Armenia",
+   "Yerevan"
+  ],
+  "count": 1
+ },
+ "coron": {
+  "group": "dest",
+  "q": [
+   "Coron landscape",
+   "Coron Philippines",
+   "Coron"
+  ],
+  "count": 1
+ },
+ "boracay-island": {
+  "group": "dest",
+  "q": [
+   "Boracay Island landscape",
+   "Boracay Island Philippines",
+   "Boracay Island"
+  ],
+  "count": 1
+ },
+ "hiroshima": {
+  "group": "dest",
+  "q": [
+   "Hiroshima landscape",
+   "Hiroshima Japan",
+   "Hiroshima"
+  ],
+  "count": 1
+ },
+ "geneva": {
+  "group": "dest",
+  "q": [
+   "Geneva landscape",
+   "Geneva Switzerland",
+   "Geneva"
+  ],
+  "count": 1
+ },
+ "slovenia": {
+  "group": "dest",
+  "q": [
+   "Slovenia landscape",
+   "Slovenia",
+   "Slovenia"
+  ],
+  "count": 1
+ },
+ "serbia": {
+  "group": "dest",
+  "q": [
+   "Serbia landscape",
+   "Serbia",
+   "Serbia"
+  ],
+  "count": 1
+ },
+ "ljubljana": {
+  "group": "dest",
+  "q": [
+   "Ljubljana landscape",
+   "Ljubljana Slovenia",
+   "Ljubljana"
+  ],
+  "count": 1
+ },
+ "belgrade": {
+  "group": "dest",
+  "q": [
+   "Belgrade landscape",
+   "Belgrade Serbia",
+   "Belgrade"
+  ],
+  "count": 1
+ },
+ "mykonos": {
+  "group": "dest",
+  "q": [
+   "Mykonos landscape",
+   "Mykonos Greece",
+   "Mykonos"
+  ],
+  "count": 1
+ },
+ "borgarnes": {
+  "group": "dest",
+  "q": [
+   "Borgarnes landscape",
+   "Borgarnes Iceland",
+   "Borgarnes"
+  ],
+  "count": 1
+ },
+ "zagreb": {
+  "group": "dest",
+  "q": [
+   "Zagreb landscape",
+   "Zagreb Croatia",
+   "Zagreb"
+  ],
+  "count": 1
+ },
+ "split": {
+  "group": "dest",
+  "q": [
+   "Split landscape",
+   "Split Croatia",
+   "Split"
+  ],
+  "count": 1
+ },
+ "reunioun-island": {
+  "group": "dest",
+  "q": [
+   "Reunioun Island landscape",
+   "Reunioun Island France",
+   "Reunioun Island"
+  ],
+  "count": 1
+ },
+ "satpura": {
+  "group": "dest",
+  "q": [
+   "Satpura landscape",
+   "Satpura Uttar Pradesh",
+   "Satpura"
+  ],
+  "count": 1
+ },
+ "ranthambore": {
+  "group": "dest",
+  "q": [
+   "Ranthambore landscape",
+   "Ranthambore Uttar Pradesh",
+   "Ranthambore"
+  ],
+  "count": 1
+ },
+ "diu": {
+  "group": "dest",
+  "q": [
+   "Diu landscape",
+   "Diu Gujarat",
+   "Diu"
+  ],
+  "count": 1
+ },
+ "bhavnagar": {
+  "group": "dest",
+  "q": [
+   "Bhavnagar landscape",
+   "Bhavnagar Gujarat",
+   "Bhavnagar"
+  ],
+  "count": 1
+ },
+ "rameswaram": {
+  "group": "dest",
+  "q": [
+   "Rameswaram landscape",
+   "Rameswaram Andhra Pradesh",
+   "Rameswaram"
+  ],
+  "count": 1
+ },
+ "kanyakumari": {
+  "group": "dest",
+  "q": [
+   "Kanyakumari landscape",
+   "Kanyakumari Andhra Pradesh",
+   "Kanyakumari"
+  ],
+  "count": 1
+ },
+ "srisailam": {
+  "group": "dest",
+  "q": [
+   "Srisailam landscape",
+   "Srisailam Andhra Pradesh",
+   "Srisailam"
+  ],
+  "count": 1
+ },
+ "india": {
+  "group": "dest",
+  "q": [
+   "India landscape",
+   "India",
+   "India"
+  ],
+  "count": 1
+ },
+ "bhairahawa": {
+  "group": "dest",
+  "q": [
+   "Bhairahawa landscape",
+   "Bhairahawa Nepal",
+   "Bhairahawa"
+  ],
+  "count": 1
+ },
+ "pokhara": {
+  "group": "dest",
+  "q": [
+   "Pokhara landscape",
+   "Pokhara Nepal",
+   "Pokhara"
+  ],
+  "count": 1
+ },
+ "mararikulam": {
+  "group": "dest",
+  "q": [
+   "Mararikulam landscape",
+   "Mararikulam Karnataka",
+   "Mararikulam"
+  ],
+  "count": 1
+ },
+ "gopalpur": {
+  "group": "dest",
+  "q": [
+   "Gopalpur landscape",
+   "Gopalpur Orissa",
+   "Gopalpur"
+  ],
+  "count": 1
+ },
+ "patna": {
+  "group": "dest",
+  "q": [
+   "Patna landscape",
+   "Patna Bihar",
+   "Patna"
+  ],
+  "count": 1
+ },
+ "kushinagar": {
+  "group": "dest",
+  "q": [
+   "Kushinagar landscape",
+   "Kushinagar Bihar",
+   "Kushinagar"
+  ],
+  "count": 1
+ },
+ "lumbini": {
+  "group": "dest",
+  "q": [
+   "Lumbini landscape",
+   "Lumbini Bihar",
+   "Lumbini"
+  ],
+  "count": 1
+ },
+ "shravasti": {
+  "group": "dest",
+  "q": [
+   "Shravasti landscape",
+   "Shravasti Bihar",
+   "Shravasti"
+  ],
+  "count": 1
+ },
+ "ranikhet": {
+  "group": "dest",
+  "q": [
+   "Ranikhet landscape",
+   "Ranikhet Uttarakhand",
+   "Ranikhet"
+  ],
+  "count": 1
+ },
+ "lachung": {
+  "group": "dest",
+  "q": [
+   "Lachung landscape",
+   "Lachung West Bengal",
+   "Lachung"
+  ],
+  "count": 1
+ },
+ "dhordo": {
+  "group": "dest",
+  "q": [
+   "Dhordo landscape",
+   "Dhordo Gujarat",
+   "Dhordo"
+  ],
+  "count": 1
+ },
+ "sonmarg": {
+  "group": "dest",
+  "q": [
+   "Sonmarg landscape",
+   "Sonmarg Jammu and Kashmir",
+   "Sonmarg"
+  ],
+  "count": 1
+ },
+ "patnitop": {
+  "group": "dest",
+  "q": [
+   "Patnitop landscape",
+   "Patnitop Jammu and Kashmir",
+   "Patnitop"
+  ],
+  "count": 1
+ },
+ "jammu": {
+  "group": "dest",
+  "q": [
+   "Jammu landscape",
+   "Jammu Jammu and Kashmir",
+   "Jammu"
+  ],
+  "count": 1
+ },
+ "marari": {
+  "group": "dest",
+  "q": [
+   "Marari landscape",
+   "Marari Kerala",
+   "Marari"
+  ],
+  "count": 1
+ },
+ "agatti-island": {
+  "group": "dest",
+  "q": [
+   "Agatti Island landscape",
+   "Agatti Island Lakshadweep",
+   "Agatti Island"
+  ],
+  "count": 1
+ },
+ "maheshwar": {
+  "group": "dest",
+  "q": [
+   "Maheshwar landscape",
+   "Maheshwar Madhya Pradesh",
+   "Maheshwar"
+  ],
+  "count": 1
+ },
+ "osian": {
+  "group": "dest",
+  "q": [
+   "Osian landscape",
+   "Osian Rajasthan",
+   "Osian"
+  ],
+  "count": 1
+ },
+ "kumbhalgarh": {
+  "group": "dest",
+  "q": [
+   "Kumbhalgarh landscape",
+   "Kumbhalgarh Rajasthan",
+   "Kumbhalgarh"
+  ],
+  "count": 1
+ },
+ "pushkar": {
+  "group": "dest",
+  "q": [
+   "Pushkar landscape",
+   "Pushkar Rajasthan",
+   "Pushkar"
+  ],
+  "count": 1
+ },
+ "pangkor": {
+  "group": "dest",
+  "q": [
+   "Pangkor landscape",
+   "Pangkor Malaysia",
+   "Pangkor"
+  ],
+  "count": 1
+ },
+ "nice": {
+  "group": "dest",
+  "q": [
+   "Nice landscape",
+   "Nice France",
+   "Nice"
+  ],
+  "count": 1
+ },
+ "fresno": {
+  "group": "dest",
+  "q": [
+   "Fresno landscape",
+   "Fresno Usa America",
+   "Fresno"
+  ],
+  "count": 1
+ },
+ "new-york": {
+  "group": "dest",
+  "q": [
+   "New York landscape",
+   "New York Usa America",
+   "New York"
+  ],
+  "count": 1
+ },
+ "costa-rica": {
+  "group": "dest",
+  "q": [
+   "Costa Rica landscape",
+   "Costa Rica",
+   "Costa Rica"
+  ],
+  "count": 1
+ },
+ "san-jose": {
+  "group": "dest",
+  "q": [
+   "San Jose landscape",
+   "San Jose Usa America",
+   "San Jose"
+  ],
+  "count": 1
+ },
+ "arenal": {
+  "group": "dest",
+  "q": [
+   "Arenal  landscape",
+   "Arenal  Costa Rica",
+   "Arenal "
+  ],
+  "count": 1
+ },
+ "monteverde": {
+  "group": "dest",
+  "q": [
+   "Monteverde landscape",
+   "Monteverde Costa Rica",
+   "Monteverde"
+  ],
+  "count": 1
+ },
+ "manuel-antonio": {
+  "group": "dest",
+  "q": [
+   "Manuel Antonio landscape",
+   "Manuel Antonio Costa Rica",
+   "Manuel Antonio"
+  ],
+  "count": 1
+ },
+ "canberra": {
+  "group": "dest",
+  "q": [
+   "Canberra landscape",
+   "Canberra Australia",
+   "Canberra"
+  ],
+  "count": 1
+ },
+ "sao-paulo": {
+  "group": "dest",
+  "q": [
+   "Sao Paulo landscape",
+   "Sao Paulo Brazil",
+   "Sao Paulo"
+  ],
+  "count": 1
+ },
+ "manaus": {
+  "group": "dest",
+  "q": [
+   "Manaus landscape",
+   "Manaus Brazil",
+   "Manaus"
+  ],
+  "count": 1
+ },
+ "batam": {
+  "group": "dest",
+  "q": [
+   "Batam landscape",
+   "Batam Indonesia",
+   "Batam"
+  ],
+  "count": 1
+ },
+ "windermere-lake": {
+  "group": "dest",
+  "q": [
+   "Windermere Lake landscape",
+   "Windermere Lake United Kingdom",
+   "Windermere Lake"
+  ],
+  "count": 1
+ },
+ "amboseli": {
+  "group": "dest",
+  "q": [
+   "Amboseli landscape",
+   "Amboseli Kenya",
+   "Amboseli"
+  ],
+  "count": 1
+ },
+ "lake-tekapo": {
+  "group": "dest",
+  "q": [
+   "Lake Tekapo landscape",
+   "Lake Tekapo New Zealand",
+   "Lake Tekapo"
+  ],
+  "count": 1
+ },
+ "greymouth": {
+  "group": "dest",
+  "q": [
+   "Greymouth landscape",
+   "Greymouth New Zealand",
+   "Greymouth"
+  ],
+  "count": 1
+ },
+ "la-digue-island": {
+  "group": "dest",
+  "q": [
+   "La Digue Island landscape",
+   "La Digue Island Seychelles",
+   "La Digue Island"
+  ],
+  "count": 1
+ },
+ "zermatt": {
+  "group": "dest",
+  "q": [
+   "Zermatt landscape",
+   "Zermatt Switzerland",
+   "Zermatt"
+  ],
+  "count": 1
+ },
+ "hurghada": {
+  "group": "dest",
+  "q": [
+   "Hurghada landscape",
+   "Hurghada Egypt",
+   "Hurghada"
+  ],
+  "count": 1
+ },
+ "jabal-akhdar": {
+  "group": "dest",
+  "q": [
+   "Jabal Akhdar landscape",
+   "Jabal Akhdar Oman",
+   "Jabal Akhdar"
+  ],
+  "count": 1
+ },
+ "bidiya": {
+  "group": "dest",
+  "q": [
+   "Bidiya landscape",
+   "Bidiya Oman",
+   "Bidiya"
+  ],
+  "count": 1
+ },
+ "angeles-city": {
+  "group": "dest",
+  "q": [
+   "Angeles City landscape",
+   "Angeles City Philippines",
+   "Angeles City"
+  ],
+  "count": 1
+ },
+ "shahdag": {
+  "group": "dest",
+  "q": [
+   "Shahdag landscape",
+   "Shahdag Azerbaijan",
+   "Shahdag"
+  ],
+  "count": 1
+ },
+ "dalat": {
+  "group": "dest",
+  "q": [
+   "Dalat landscape",
+   "Dalat Vietnam",
+   "Dalat"
+  ],
+  "count": 1
+ },
+ "vientiane": {
+  "group": "dest",
+  "q": [
+   "Vientiane landscape",
+   "Vientiane Laos",
+   "Vientiane"
+  ],
+  "count": 1
+ },
+ "riyadh": {
+  "group": "dest",
+  "q": [
+   "Riyadh landscape",
+   "Riyadh Saudi Arabia",
+   "Riyadh"
+  ],
+  "count": 1
+ },
+ "jeddah": {
+  "group": "dest",
+  "q": [
+   "Jeddah landscape",
+   "Jeddah Saudi Arabia",
+   "Jeddah"
+  ],
+  "count": 1
+ },
+ "shenzhen": {
+  "group": "dest",
+  "q": [
+   "Shenzhen landscape",
+   "Shenzhen China",
+   "Shenzhen"
+  ],
+  "count": 1
+ },
+ "chongqing": {
+  "group": "dest",
+  "q": [
+   "Chongqing landscape",
+   "Chongqing China",
+   "Chongqing"
+  ],
+  "count": 1
+ },
+ "chengdu": {
+  "group": "dest",
+  "q": [
+   "Chengdu landscape",
+   "Chengdu China",
+   "Chengdu"
+  ],
+  "count": 1
+ },
+ "taipei": {
+  "group": "dest",
+  "q": [
+   "Taipei landscape",
+   "Taipei Taiwan",
+   "Taipei"
+  ],
+  "count": 1
+ },
+ "disney-adventure": {
+  "group": "dest",
+  "q": [
+   "Disney Adventure landscape",
+   "Disney Adventure Singapore",
+   "Disney Adventure"
+  ],
+  "count": 1
+ },
+ "jeonju": {
+  "group": "dest",
+  "q": [
+   "Jeonju landscape",
+   "Jeonju South Korea",
+   "Jeonju"
+  ],
+  "count": 1
+ },
+ "yeosu": {
+  "group": "dest",
+  "q": [
+   "Yeosu landscape",
+   "Yeosu South Korea",
+   "Yeosu"
+  ],
+  "count": 1
+ },
+ "sheki": {
+  "group": "dest",
+  "q": [
+   "Sheki landscape",
+   "Sheki Azerbaijan",
+   "Sheki"
+  ],
+  "count": 1
+ },
+ "darwin": {
+  "group": "dest",
+  "q": [
+   "Darwin landscape",
+   "Darwin Australia",
+   "Darwin"
+  ],
+  "count": 1
+ },
+ "slovakia": {
+  "group": "dest",
+  "q": [
+   "Slovakia landscape",
+   "Slovakia",
+   "Slovakia"
+  ],
+  "count": 1
+ },
+ "bratislava": {
+  "group": "dest",
+  "q": [
+   "Bratislava landscape",
+   "Bratislava Slovakia",
+   "Bratislava"
+  ],
+  "count": 1
+ },
+ "mijas": {
+  "group": "dest",
+  "q": [
+   "Mijas landscape",
+   "Mijas Spain",
+   "Mijas"
+  ],
+  "count": 1
+ },
+ "akureyri": {
+  "group": "dest",
+  "q": [
+   "Akureyri landscape",
+   "Akureyri Iceland",
+   "Akureyri"
+  ],
+  "count": 1
+ },
+ "vik": {
+  "group": "dest",
+  "q": [
+   "Vik landscape",
+   "Vik Iceland",
+   "Vik"
+  ],
+  "count": 1
+ },
+ "pisa": {
+  "group": "dest",
+  "q": [
+   "Pisa landscape",
+   "Pisa Italy",
+   "Pisa"
+  ],
+  "count": 1
+ },
+ "naples": {
+  "group": "dest",
+  "q": [
+   "Naples landscape",
+   "Naples Italy",
+   "Naples"
+  ],
+  "count": 1
+ },
+ "bakuriani": {
+  "group": "dest",
+  "q": [
+   "Bakuriani landscape",
+   "Bakuriani Georgia",
+   "Bakuriani"
+  ],
+  "count": 1
+ },
+ "batumi": {
+  "group": "dest",
+  "q": [
+   "Batumi landscape",
+   "Batumi Georgia",
+   "Batumi"
+  ],
+  "count": 1
+ },
+ "costa-del-sol": {
+  "group": "dest",
+  "q": [
+   "Costa Del Sol landscape",
+   "Costa Del Sol Spain",
+   "Costa Del Sol"
+  ],
+  "count": 1
+ },
+ "saariselka": {
+  "group": "dest",
+  "q": [
+   "Saariselka landscape",
+   "Saariselka Finland",
+   "Saariselka"
+  ],
+  "count": 1
+ },
+ "south-east-asia": {
+  "group": "dest",
+  "q": [
+   "bangkok temple",
+   "southeast asia beach"
+  ],
+  "count": 1
+ },
+ "east-asia": {
+  "group": "dest",
+  "q": [
+   "kyoto temple",
+   "seoul palace"
+  ],
+  "count": 1
+ },
+ "australia-and-pacific": {
+  "group": "dest",
+  "q": [
+   "sydney opera house",
+   "new zealand lake"
+  ],
+  "count": 1
+ },
+ "central-asia-and-caucasus": {
+  "group": "dest",
+  "q": [
+   "tbilisi",
+   "almaty mountains"
+  ],
+  "count": 1
+ },
+ "middle-east": {
+  "group": "dest",
+  "q": [
+   "dubai skyline",
+   "petra"
+  ],
+  "count": 1
+ },
+ "americas": {
+  "group": "dest",
+  "q": [
+   "grand canyon",
+   "machu picchu"
+  ],
+  "count": 1
+ },
+ "indian-ocean-and-neighbours": {
+  "group": "dest",
+  "q": [
+   "maldives water villa",
+   "mauritius beach"
+  ],
+  "count": 1
+ },
+ "more-destinations": {
+  "group": "dest",
+  "q": [
+   "travel world landscape",
+   "scenic landscape"
+  ],
+  "count": 1
+ }
+}
