@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev -p 3850",
-    "build": "next build",
+    "build": "next build --webpack",
     "start": "next start -p 3850",
     "data": "node scripts/build-data.mjs",
     "banners": "node scripts/banners/render.mjs"
