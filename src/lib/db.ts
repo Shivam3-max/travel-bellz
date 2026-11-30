@@ -2,6 +2,7 @@ import 'server-only';
 import { DatabaseSync } from 'node:sqlite';
 import fs from 'node:fs';
 import path from 'node:path';
+import { DATA_DIR } from './paths';
 import { site as defaultSite } from './site';
 import { VISAS as SEED_VISAS } from '@/data/visa';
 import { RATES as SEED_RATES } from '@/data/forex';
@@ -9,7 +10,7 @@ import { SEED_FAQS } from '@/data/faqs';
 import BANNER_ART from '../../scripts/banners/banners.json';
 
 // One SQLite file for all admin-managed data. node:sqlite is built into Node 22+.
-const FILE = path.join(process.cwd(), 'data', 'admin.db');
+const FILE = path.join(DATA_DIR, 'admin.db');
 
 type G = typeof globalThis & { __tbdb?: DatabaseSync };
 const g = globalThis as G;
@@ -115,7 +116,7 @@ function seed(db: DatabaseSync) {
     db.prepare("INSERT INTO settings(key, value) VALUES('banners_seeded', 'true')").run();
   }
   // import enquiries saved before the database existed
-  const legacy = path.join(process.cwd(), 'data', 'leads.jsonl');
+  const legacy = path.join(DATA_DIR, 'leads.jsonl');
   if (fs.existsSync(legacy) && !has('SELECT COUNT(*) n FROM leads')) {
     const ins = db.prepare('INSERT INTO leads(created_at, kind, name, phone, email, context, message, page, data) VALUES(?,?,?,?,?,?,?,?,?)');
     for (const line of fs.readFileSync(legacy, 'utf8').split('\n').filter(Boolean)) {

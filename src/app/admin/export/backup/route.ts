@@ -2,11 +2,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { currentUser, can } from '@/lib/auth';
 import { db, audit } from '@/lib/db';
+import { DATA_DIR } from '@/lib/paths';
 
 export async function GET() {
   const u = await currentUser();
   if (!u || !can(u, 'sync')) return new Response('Unauthorized', { status: 401 });
-  const file = path.join(process.cwd(), 'data', 'backup-tmp.db');
+  const file = path.join(DATA_DIR, 'backup-tmp.db');
   try { fs.rmSync(file, { force: true }); } catch {}
   db().exec(`VACUUM INTO '${file.replace(/'/g, "''")}'`);
   const buf = fs.readFileSync(file);

@@ -1,10 +1,11 @@
 import 'server-only';
 import fs from 'node:fs';
 import path from 'node:path';
+import { DATA_DIR } from '../paths';
 import crypto from 'node:crypto';
 import { run, now, all } from '../db';
 
-export const UPLOAD_DIR = path.join(process.cwd(), 'data', 'uploads');
+export const UPLOAD_DIR = path.join(DATA_DIR, 'uploads');
 const TYPES: Record<string, string> = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp', 'image/avif': 'avif', 'image/gif': 'gif', 'image/svg+xml': 'svg' };
 export const MAX_BYTES = 8 * 1024 * 1024;
 
