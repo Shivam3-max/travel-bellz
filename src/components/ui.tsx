@@ -3,6 +3,7 @@ import Icon from './Icon';
 import Img from './Img';
 import type { Dest } from '@/lib/types';
 import BannerCarousel from './BannerCarousel';
+import { webpSrcSet } from '@/lib/img';
 import { getBanners } from '@/lib/content';
 import { shortInr } from '@/lib/format';
 
@@ -55,7 +56,7 @@ export function HeroSlot({ title, sub, eyebrow, children, size = 'lg', note = 'H
   const banners = slot ? getBanners(slot) : [];
   if (banners.length) {
     const list = slot === 'home' ? banners : banners.slice(0, 1);
-    return <BannerCarousel banners={list.map((b) => ({ id: b.id, image: b.image, mobile_image: b.mobile_image, title: b.title, subtitle: b.subtitle, cta_label: b.cta_label, cta_link: b.cta_link, show_text: b.show_text }))} fallbackTitle={title} fallbackSub={sub} eyebrow={eyebrow} minH={h}>{children}</BannerCarousel>;
+    return <BannerCarousel banners={list.map((b) => ({ id: b.id, image: b.image, mobile_image: b.mobile_image, image_set: webpSrcSet(b.image), mobile_set: webpSrcSet(b.mobile_image), title: b.title, subtitle: b.subtitle, cta_label: b.cta_label, cta_link: b.cta_link, show_text: b.show_text }))} fallbackTitle={title} fallbackSub={sub} eyebrow={eyebrow} minH={h}>{children}</BannerCarousel>;
   }
   return (
     <section className={`hero-slot relative overflow-hidden ${h}`} aria-label="Hero banner">

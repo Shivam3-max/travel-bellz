@@ -230,7 +230,7 @@ export default function Home() {
       {/* Corporate */}
       <section className="section container-x">
         <div className="grid overflow-hidden rounded-3xl border border-line md:grid-cols-2">
-          <div className="relative min-h-[260px]"><Img src="corporate" group="svc" alt="Corporate travel" label="Corporate travel" /></div>
+          <div className="relative min-h-[260px]"><Img src="corporate" group="svc" alt="Corporate travel" label="Corporate travel" sizes="(min-width: 1024px) 520px, 90vw" /></div>
           <div className="p-7 md:p-10">
             <p className="eyebrow mb-2">For businesses</p>
             <h2 className="font-display text-2xl font-bold md:text-3xl">Corporate travel & MICE</h2>
@@ -253,7 +253,7 @@ export default function Home() {
                 <p className="text-sun-500" aria-label={`${t.rating} out of 5`}>{'★'.repeat(t.rating)}</p>
                 <blockquote className="mt-3 text-[15px] leading-relaxed text-ink-700">“{t.text}”</blockquote>
                 <figcaption className="mt-5 flex items-center gap-3">
-                  <span className="h-10 w-10 overflow-hidden rounded-full bg-brand-50">{t.photo ? <Img src={t.photo} alt={t.name} /> : <span className="grid h-full w-full place-items-center font-semibold text-brand-700">{t.name[0]}</span>}</span>
+                  <span className="h-10 w-10 overflow-hidden rounded-full bg-brand-50">{t.photo ? <Img src={t.photo} alt={t.name} sizes="48px" /> : <span className="grid h-full w-full place-items-center font-semibold text-brand-700">{t.name[0]}</span>}</span>
                   <span><span className="block text-sm font-semibold">{t.name}</span><span className="block text-xs text-ink-500">{[t.location, t.trip].filter(Boolean).join(' · ')}</span></span>
                 </figcaption>
               </figure>

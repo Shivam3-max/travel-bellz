@@ -2,12 +2,23 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 
-type B = { id: number; image: string; mobile_image: string | null; title: string | null; subtitle: string | null; cta_label: string | null; cta_link: string | null; show_text: number };
+type B = { id: number; image: string; mobile_image: string | null; image_set?: string; mobile_set?: string; title: string | null; subtitle: string | null; cta_label: string | null; cta_link: string | null; show_text: number };
 
 /** Uploaded hero banner(s). Rotates every 6 s when there are several; pauses on hover; respects reduced motion. */
 export default function BannerCarousel({ banners, fallbackTitle, fallbackSub, eyebrow, minH, children }: { banners: B[]; fallbackTitle?: string; fallbackSub?: string; eyebrow?: string; minH: string; children?: React.ReactNode }) {
   const [i, setI] = useState(0);
   const [paused, setPaused] = useState(false);
+  // only the first banner loads with the page; the rest load once it has finished (or on first rotation)
+  const [rest, setRest] = useState(false);
+  useEffect(() => {
+    if (banners.length < 2) return;
+    const go = () => setTimeout(() => setRest(true), 1500);
+    if (document.readyState === 'complete') { const t = go(); return () => clearTimeout(t); }
+    let t: ReturnType<typeof setTimeout>;
+    const on = () => { t = go(); };
+    addEventListener('load', on, { once: true });
+    return () => { removeEventListener('load', on); clearTimeout(t); };
+  }, [banners.length]);
   useEffect(() => {
     if (banners.length < 2 || paused || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const t = setInterval(() => setI((x) => (x + 1) % banners.length), 6000);
@@ -19,11 +30,13 @@ export default function BannerCarousel({ banners, fallbackTitle, fallbackSub, ey
         const title = b.title || fallbackTitle; const sub = b.subtitle || (b.title ? '' : fallbackSub);
         return (
           <div key={b.id} className={`absolute inset-0 transition-opacity duration-700 ${n === i ? 'opacity-100' : 'pointer-events-none opacity-0'}`} aria-hidden={n !== i}>
-            <picture className="absolute inset-0 block">
+            {(n === 0 || rest || n === i) && <picture className="absolute inset-0 block">
+              {b.mobile_image && b.mobile_set && <source media="(max-width: 767px)" type="image/webp" srcSet={b.mobile_set} sizes="100vw" />}
               {b.mobile_image && <source media="(max-width: 767px)" srcSet={b.mobile_image} />}
+              {b.image_set && <source type="image/webp" srcSet={b.image_set} sizes="100vw" />}
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={b.image} alt={b.title || ''} className="h-full w-full object-cover" loading={n === 0 ? 'eager' : 'lazy'} />
-            </picture>
+              <img src={b.image} alt={b.title || ''} className="h-full w-full object-cover" loading={n === 0 ? 'eager' : 'lazy'} fetchPriority={n === 0 ? 'high' : undefined} decoding="async" />
+            </picture>}
             {/* The whole banner is the link — no button */}
             {b.cta_link && <Link href={b.cta_link} className="absolute inset-0 z-[1]" aria-label={b.cta_label || b.title || 'Open'} tabIndex={n === i ? 0 : -1} />}
             {b.show_text ? (

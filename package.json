@@ -7,7 +7,8 @@
     "build": "next build --webpack",
     "start": "next start -p 3850",
     "data": "node scripts/build-data.mjs",
-    "banners": "node scripts/banners/render.mjs"
+    "banners": "node scripts/banners/render.mjs",
+    "images": "node scripts/optimize-images.mjs"
   },
   "dependencies": {
     "next": "^16.4.6",

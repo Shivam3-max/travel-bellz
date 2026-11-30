@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Sidebar, { type NavItem } from '@/components/admin/Sidebar';
+import UploadCompressor from '@/components/admin/UploadCompressor';
 import { requireUser, can, ROLE_LABEL } from '@/lib/auth';
 import { logoutAction } from '@/lib/admin/auth-actions';
 import { get } from '@/lib/db';
@@ -33,6 +34,7 @@ export default async function PanelLayout({ children }: { children: React.ReactN
   const items = NAV.filter((n) => can(user, n.area) && (n.href !== '/admin/packages' || basePackages().length > 0)).map(({ area, ...n }) => ({ ...n, badge: n.href === '/admin/leads' ? newLeads : undefined }));
   return (
     <div className="min-h-screen bg-[#f3f5f9] text-slate-900">
+      <UploadCompressor />
       <Sidebar items={items} user={{ name: user.name, role: ROLE_LABEL[user.role] }} logout={logoutAction} />
       <div className="lg:pl-64"><main className="mx-auto max-w-[1280px] px-4 py-6 md:px-8 md:py-8">{children}</main></div>
     </div>

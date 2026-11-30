@@ -29,6 +29,12 @@ Thomas Cook's firewall blocks fast scraping — keep `WORKERS` at 1–2.
 `data/image-credits.json`. Grayscale or dull photos are rejected automatically. To replace a photo, drop your own
 `public/img/dest/<slug>.jpg` and run `npm run data`.
 
+**Image speed:** after adding or replacing any photo in `public/img/`, run `npm run images`. It makes WebP copies at
+several widths in `public/img/w/` (only the changed photos are redone), and pages automatically serve the smallest copy that
+fits each slot. Photos without copies still work; they just load the full-size original. Commit `public/img/w/` and
+`src/data/generated/img-variants.json` along with the photos. Photos uploaded in the admin panel are shrunk to WebP
+(max 2400 px) in the browser before upload, so they need no extra step.
+
 **Hero banners are intentionally empty** (`HeroSlot` in `src/components/ui.tsx`) — add Travel Bellz's own creatives there.
 
 ## Before launch — fill in
