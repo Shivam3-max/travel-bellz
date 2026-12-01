@@ -8,10 +8,10 @@ export function Submit({ children = 'Save changes', className = '', pendingText 
 }
 
 /** A submit button that asks for confirmation first (for deletes and other destructive actions). */
-export function ConfirmSubmit({ children, message, className = '' }: { children: React.ReactNode; message: string; className?: string }) {
+export function ConfirmSubmit({ children, message, className = '', formAction }: { children: React.ReactNode; message: string; className?: string; formAction?: (fd: FormData) => void | Promise<void> }) {
   const { pending } = useFormStatus();
   return (
-    <button disabled={pending} onClick={(e) => { if (!confirm(message)) e.preventDefault(); }}
+    <button disabled={pending} formAction={formAction} formNoValidate={!!formAction} onClick={(e) => { if (!confirm(message)) e.preventDefault(); }}
       className={className || 'inline-flex items-center justify-center gap-1.5 rounded-lg border border-red-200 bg-white px-3 py-2 text-sm font-semibold text-red-600 hover:bg-red-50 disabled:opacity-50'}>
       {pending ? 'Working…' : children}
     </button>

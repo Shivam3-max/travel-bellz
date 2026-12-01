@@ -47,7 +47,7 @@ export type Banner = { id: number; slot: string; image: string; mobile_image: st
 /** Active banners for a page slot, respecting optional start/end dates. */
 export function getBanners(slot: string): Banner[] {
   const today = new Date().toISOString().slice(0, 10);
-  return all<Banner>('SELECT * FROM banners WHERE slot=? AND active=1 ORDER BY sort, id', slot)
+  return all<Banner>('SELECT * FROM banners WHERE slot=? AND active=1 ORDER BY sort, id DESC', slot)
     .filter((b) => (!b.starts_at || b.starts_at <= today) && (!b.ends_at || b.ends_at >= today));
 }
 

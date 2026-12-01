@@ -67,3 +67,18 @@ First visit opens **/admin/setup** to create the super admin (your own email + p
 
 Data lives in `data/admin.db` (SQLite, built into Node) and uploads in `data/uploads/` — back both up. Both are git-ignored.
 Roles: **Agent** sees only Dashboard + their own/unassigned leads; **Manager** everything except staff, settings and sync.
+
+## End-to-end tests
+
+`tests/e2e/run.mjs` drives a real browser (Playwright) through the whole site: every public page and link, all enquiry
+forms, wishlist/compare, and every admin action (leads, packages, destinations, banners, visa, forex, testimonials,
+FAQs, media, settings, staff roles, profile, sync). It creates and deletes data, so run it **only against a local
+server with an empty data folder**, never the live site (it refuses travelbellz.com):
+
+```bash
+npm run build
+DATA_DIR=/tmp/tb-e2e SITE_URL=http://localhost:3860 npx next start -p 3860   # empty folder each run
+E2E_DATA_DIR=/tmp/tb-e2e npm run test:e2e                                    # in a second terminal
+```
+
+Failures are listed with a screenshot in `tests/e2e/results/`. `E2E_ONLY=<regex>` runs matching tests only.

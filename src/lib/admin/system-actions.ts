@@ -1,6 +1,4 @@
 'use server';
-import { execFile } from 'node:child_process';
-import path from 'node:path';
 import { redirect } from 'next/navigation';
 import { revalidatePath } from 'next/cache';
 import { get, run, now, audit, bumpCatalog } from '../db';
@@ -71,17 +69,14 @@ export async function signOutEverywhere(fd: FormData) {
   redirect('/admin/users?saved=1');
 }
 
-/** Re-runs scripts/build-data.mjs (compacts harvested Thomas Cook data, refreshes image manifest). */
+/** Clears every cached page so admin changes (prices, photos, banners…) show on the site straight away.
+ *  The package/destination data itself is built into the app at deploy time (npm run data, then push). */
 export async function rebuildData() {
   const u = await requireUser('sync');
-  const root = process.cwd();
-  const out = await new Promise<string>((resolve) => {
-    execFile(process.execPath, [path.join(root, 'scripts', 'build-data.mjs')], { cwd: root, timeout: 120000 }, (e, stdout, stderr) => resolve(e ? `ERROR: ${stderr || e.message}` : stdout));
-  });
-  audit(u, 'rebuild_data', 'sync', '', out.split('\n')[0]);
   bumpCatalog();
   revalidatePath('/', 'layout');
-  redirect(`/admin/sync?${out.startsWith('ERROR') ? 'error' : 'saved'}=${encodeURIComponent(out.split('\n')[0])}`);
+  audit(u, 'refresh_site', 'sync');
+  redirect('/admin/sync?saved=' + encodeURIComponent('Site refreshed.'));
 }
 
 export async function clearSessions() {

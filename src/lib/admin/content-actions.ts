@@ -56,9 +56,10 @@ export async function saveRates(fd: FormData) {
   audit(u, 'update_forex_rates', 'forex', '', `${changed} rates`);
   done('/admin/forex?saved=1');
 }
-export async function deleteRate(fd: FormData) {
+// bound per row in the page: deleteRate.bind(null, code) — a button's own name/value is replaced by React for server actions
+export async function deleteRate(rawCode: string) {
   const u = await requireUser('forex');
-  const code = str(fd.get('delete_code'), 3);
+  const code = str(rawCode, 3).toUpperCase();
   run('DELETE FROM forex_rates WHERE code=?', code);
   audit(u, 'delete_forex_rate', 'forex', code);
   done('/admin/forex?deleted=1');

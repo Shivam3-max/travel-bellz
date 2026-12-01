@@ -1,5 +1,5 @@
 import { PageHeader, Card, Field, Notice, inputCls } from '@/components/admin/ui';
-import { Submit } from '@/components/admin/client';
+import { Submit, ConfirmSubmit } from '@/components/admin/client';
 import { requireUser } from '@/lib/auth';
 import { all } from '@/lib/db';
 import { getSettings } from '@/lib/content';
@@ -26,7 +26,7 @@ export default async function ForexAdmin({ searchParams }: { searchParams: Promi
                     <td className="py-2 pr-3"><input name={`inr_${r.code}`} defaultValue={r.inr} inputMode="decimal" className={`${inputCls} max-w-[140px]`} aria-label={`${r.code} rate`} /></td>
                     <td className="py-2 pr-3"><input name={`sort_${r.code}`} type="number" defaultValue={r.sort} className={`${inputCls} max-w-[80px]`} aria-label={`${r.code} order`} /></td>
                     <td className="py-2"><input type="checkbox" name={`active_${r.code}`} defaultChecked={!!r.active} className="h-4 w-4 accent-[#2b3a63]" aria-label={`Show ${r.code}`} /></td>
-                    <td className="py-2 text-right"><button formAction={deleteRate} name="delete_code" value={r.code} className="text-xs font-semibold text-slate-400 hover:text-red-600">Remove</button></td>
+                    <td className="py-2 text-right"><ConfirmSubmit formAction={deleteRate.bind(null, r.code)} message={`Remove ${r.code} from the website?`} className="text-xs font-semibold text-slate-400 hover:text-red-600">Remove</ConfirmSubmit></td>
                   </tr>
                 ))}
               </tbody>

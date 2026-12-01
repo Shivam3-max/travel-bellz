@@ -9,3 +9,5 @@ data/uploads
 data/leads.jsonl
 data/backup-tmp.db
 tsconfig.tsbuildinfo
+
+tests/e2e/results

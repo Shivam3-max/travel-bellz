@@ -40,8 +40,14 @@ ${s.notes ? 'Notes: ' + s.notes : ''}`;
     if (!s.name.trim()) return setErr('Please add your name.');
     if (!/^[6-9]\d{9}$/.test(s.phone.replace(/\D/g, '').slice(-10))) return setErr('Please enter a valid 10-digit mobile number.');
     setErr('');
-    try { await fetch('/api/enquiry', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ kind: 'tailor-made', name: s.name, phone: s.phone, email: s.email, message: summary, page: '/plan-my-trip' }) }); } catch {}
-    setDone(true);
+    let ok = false;
+    try {
+      const r = await fetch('/api/enquiry', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ kind: 'tailor-made', name: s.name, phone: s.phone, email: s.email, message: summary, page: '/plan-my-trip' }) });
+      ok = r.ok && (await r.json().catch(() => ({}))).ok === true;
+    } catch {}
+    // only show the success screen once the plan is really saved
+    if (ok) setDone(true);
+    else setErr('send-failed');
   }
 
   if (done) {
@@ -170,7 +176,8 @@ ${s.notes ? 'Notes: ' + s.notes : ''}`;
                 <div><label className="label" htmlFor="te">Email (optional)</label><input id="te" type="email" value={s.email} onChange={(e) => up({ email: e.target.value })} className="input" autoComplete="email" /></div>
                 <div><label className="label" htmlFor="tno">Anything else?</label><textarea id="tno" rows={3} value={s.notes} onChange={(e) => up({ notes: e.target.value })} className="input resize-none" placeholder="Anniversary, dietary needs, must-see places…" /></div>
               </div>
-              {err && <p className="mt-3 text-sm font-medium text-coral-500">{err}</p>}
+              {err && <p role="alert" className="mt-3 text-sm font-medium text-coral-500">{err === 'send-failed' ? <>Sorry, we couldn’t send your plan just now. Please try again, or <a href={waLink(`Hi Travel Bellz, I'm ${s.name}.
+${summary}`)} target="_blank" rel="noopener" className="underline">send it on WhatsApp</a>.</> : err}</p>}
             </div>
             <div className="rounded-2xl bg-mist p-5">
               <p className="font-display font-semibold">Your trip</p>

@@ -29,9 +29,9 @@ export default async function Sync({ searchParams }: { searchParams: Promise<Rec
         <Stat label="Destinations" value={getDestinations().filter((d) => d.count).length} sub={`${count('public/img/dest')} with photos`} icon="pin" tone="slate" />
       </div>
       <div className="mt-6 grid gap-6 lg:grid-cols-2">
-        <Card title="Rebuild catalogue" sub={`Last built ${meta.builtAt ? new Date(meta.builtAt).toLocaleString('en-IN') : '—'}`}>
-          <p className="text-sm text-slate-600">Re-compacts the harvested Thomas Cook data and refreshes the photo list. Run after adding photos to <code className="rounded bg-slate-100 px-1">public/img</code> or new harvest files.</p>
-          <form action={rebuildData} className="mt-4"><Submit pendingText="Rebuilding… (up to a minute)">Rebuild now</Submit></form>
+        <Card title="Refresh the website" sub={`Catalogue data built ${meta.builtAt ? new Date(meta.builtAt).toLocaleString('en-IN') : '—'}`}>
+          <p className="text-sm text-slate-600">Clears the site’s page cache so recent changes appear everywhere. Use it if a page still shows old content after an edit. New photos in <code className="rounded bg-slate-100 px-1">public/img</code> go live with the next deploy.</p>
+          <form action={rebuildData} className="mt-4"><Submit pendingText="Refreshing…">Refresh now</Submit></form>
         </Card>
         <Card title="About Thomas Cook updates">
           <p className="text-sm text-slate-600">Package lists were collected from thomascook.in. Thomas Cook’s site now blocks automated collection, so new packages and price changes can’t be pulled in automatically.</p>

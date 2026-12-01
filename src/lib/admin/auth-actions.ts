@@ -7,20 +7,20 @@ import { createSession, destroySession, hashPassword, verifyPassword, passwordPr
 // Simple in-memory brute-force guard: 8 failed attempts per email+IP per 15 minutes.
 const attempts = new Map<string, { n: number; until: number }>();
 
-export async function loginAction(_: unknown, fd: FormData): Promise<{ error?: string }> {
+export async function loginAction(_: unknown, fd: FormData): Promise<{ error?: string; email?: string }> {
   const email = String(fd.get('email') || '').trim().toLowerCase();
   const pw = String(fd.get('password') || '');
   const ip = (await headers()).get('x-forwarded-for') || 'local';
   const key = email + '|' + ip;
   const a = attempts.get(key);
-  if (a && a.n >= 8 && a.until > Date.now()) return { error: 'Too many attempts. Try again in 15 minutes.' };
+  if (a && a.n >= 8 && a.until > Date.now()) return { error: 'Too many attempts. Try again in 15 minutes.', email };
   const u = get<{ id: number; name: string; password_hash: string; active: number }>('SELECT id, name, password_hash, active FROM users WHERE email=?', email);
   if (!u || !verifyPassword(pw, u.password_hash)) {
     attempts.set(key, { n: (a && a.until > Date.now() ? a.n : 0) + 1, until: Date.now() + 15 * 60e3 });
     audit(null, 'login_failed', 'user', email);
-    return { error: 'Email or password is incorrect.' };
+    return { error: 'Email or password is incorrect.', email };
   }
-  if (!u.active) return { error: 'This account is disabled. Ask the super admin.' };
+  if (!u.active) return { error: 'This account is disabled. Ask the super admin.', email };
   attempts.delete(key);
   await createSession(u.id);
   audit({ id: u.id, name: u.name }, 'login', 'user', String(u.id));
@@ -28,15 +28,15 @@ export async function loginAction(_: unknown, fd: FormData): Promise<{ error?: s
   redirect(next.startsWith('/admin') ? next : '/admin');
 }
 
-export async function setupAction(_: unknown, fd: FormData): Promise<{ error?: string }> {
+export async function setupAction(_: unknown, fd: FormData): Promise<{ error?: string; name?: string; email?: string }> {
   if (userCount() > 0) redirect('/admin/login');
   const name = String(fd.get('name') || '').trim();
   const email = String(fd.get('email') || '').trim().toLowerCase();
   const pw = String(fd.get('password') || '');
-  if (!name || !/^\S+@\S+\.\S+$/.test(email)) return { error: 'Enter your name and a valid email.' };
+  if (!name || !/^\S+@\S+\.\S+$/.test(email)) return { error: 'Enter your name and a valid email.', name, email };
   const p = passwordProblem(pw);
-  if (p) return { error: p };
-  if (pw !== fd.get('confirm')) return { error: 'Passwords do not match.' };
+  if (p) return { error: p, name, email };
+  if (pw !== fd.get('confirm')) return { error: 'Passwords do not match.', name, email };
   const r = run('INSERT INTO users(name, email, password_hash, role, created_at) VALUES(?,?,?,?,?)', name, email, hashPassword(pw), 'super_admin', now());
   audit({ id: Number(r.lastInsertRowid), name }, 'setup_super_admin', 'user', String(r.lastInsertRowid));
   await createSession(Number(r.lastInsertRowid));

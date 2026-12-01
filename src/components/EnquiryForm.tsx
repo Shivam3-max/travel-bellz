@@ -10,16 +10,22 @@ export default function EnquiryForm({ kind = 'holiday', context = '', title = 'G
   const [sent, setSent] = useState<null | Record<string, string>>(null);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState('');
+  const [failed, setFailed] = useState('');
 
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const fd = Object.fromEntries(new FormData(e.currentTarget).entries()) as Record<string, string>;
     if (!/^[6-9]\d{9}$/.test((fd.phone || '').replace(/\D/g, '').slice(-10))) { setErr('Please enter a valid 10-digit mobile number.'); return; }
-    setErr(''); setBusy(true);
+    setErr(''); setFailed(''); setBusy(true);
+    let ok = false;
     try {
-      await fetch('/api/enquiry', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ kind, context, ...fd, page: location.pathname }) });
+      const r = await fetch('/api/enquiry', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ kind, context, ...fd, page: location.pathname }) });
+      ok = r.ok && (await r.json().catch(() => ({}))).ok === true;
     } catch {}
-    setBusy(false); setSent(fd);
+    setBusy(false);
+    // only thank the visitor once the enquiry is really saved; otherwise keep their details and offer WhatsApp
+    if (ok) setSent(fd);
+    else setFailed(`Hi Travel Bellz, I'm ${fd.name}. ${context ? `Enquiry: ${context}. ` : ''}Please call me on ${fd.phone}. ${fd.message || ''}`);
   }
 
   if (sent) {
@@ -74,6 +80,12 @@ export default function EnquiryForm({ kind = 'holiday', context = '', title = 'G
       {!compact && <div><label className="label" htmlFor={`m-${kind}`}>Anything else? (optional)</label><textarea id={`m-${kind}`} name="message" rows={3} className="input resize-none" placeholder="Budget, hotel preference, special occasions…" /></div>}
       {extra}
       {err && <p className="text-xs font-medium text-coral-500">{err}</p>}
+      {failed && (
+        <p role="alert" className="rounded-lg bg-coral-50 p-3 text-xs font-medium text-coral-500">
+          Sorry, we couldn’t send your request just now. Please try again, or{' '}
+          <a href={waLink(failed)} target="_blank" rel="noopener" className="underline">message us on WhatsApp</a>.
+        </p>
+      )}
       <button disabled={busy} className="btn btn-primary w-full !py-3">{busy ? 'Sending…' : 'Request a callback'}</button>
       <p className="text-center text-[11px] text-ink-400">No spam. A planner calls you back — usually within 2 working hours.</p>
     </form>
