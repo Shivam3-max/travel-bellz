@@ -114,7 +114,7 @@ export function matches(p: Pkg, q: Query, skip?: keyof Query) {
   }
   if (q.budget && skip !== 'budget') {
     const bs = q.budget.split(',').map((k) => BUDGETS.find((b) => b.key === k)).filter(Boolean);
-    if (bs.length && !bs.some((b) => p.price >= b!.min && p.price < b!.max)) return false;
+    if (bs.length && !bs.some((b) => p.price > 0 && p.price >= b!.min && p.price < b!.max)) return false;
   }
   if (q.month && skip !== 'month' && !q.month.split(',').some((m) => p.months.includes(m))) return false;
   if (q.hub && skip !== 'hub' && !p.hubs.includes(q.hub)) return false;
@@ -161,7 +161,7 @@ export function facets(q: Query, base: Pkg[] = getPackages()): Facets {
     type: count('type', ['group', 'customised'], (p, v) => p.tourType === v),
     theme: count('theme', themeKeys, (p, v) => p.themes.includes(v)).filter((x) => x.count),
     dur: count('dur', DURATIONS.map((d) => d.key), (p, v) => { const d = DURATIONS.find((x) => x.key === v)!; return p.nights >= d.min && p.nights <= d.max; }),
-    budget: count('budget', BUDGETS.map((b) => b.key), (p, v) => { const b = BUDGETS.find((x) => x.key === v)!; return p.price >= b.min && p.price < b.max; }),
+    budget: count('budget', BUDGETS.map((b) => b.key), (p, v) => { const b = BUDGETS.find((x) => x.key === v)!; return p.price > 0 && p.price >= b.min && p.price < b.max; }),
     month: count('month', MONTHS, (p, v) => p.months.includes(v)),
     incl: count('incl', ['flights', 'visa', 'tourManager', 'transfers'], (p, v) => (p.incl as Record<string, boolean>)[v]),
     hubs: Object.entries(hubCount).sort((a, b) => b[1] - a[1]).map(([value, count]) => ({ value, count })),

@@ -332,6 +332,37 @@ await test('leads CSV export downloads every lead', async () => {
 section('Admin: own packages');
 // =====================================================================================
 let pkgId, pkgSlug;
+await test('ready-made tours (src/data/seed-packages.json) are added once and published', async () => {
+  const seed = JSON.parse(fs.readFileSync(new URL('../../src/data/seed-packages.json', import.meta.url), 'utf8'));
+  const rows = qa("SELECT id, status FROM custom_packages WHERE id LIKE 'TBW%'");
+  expect(rows.length === seed.length && rows.every((r) => r.status === 'published'), `${rows.length}/${seed.length} seeded and published`);
+  expect(q1("SELECT COUNT(*) n FROM settings WHERE key LIKE 'seeded_package:%'").n === seed.length, 'seeded markers missing');
+  await visit(page, `/packages/${seed[1].slug}`);
+  for (const s of ['Day-wise itinerary', 'Trip highlights', 'Hotels', 'Things to note', 'On request']) expect(await page.getByText(s, { exact: false }).count(), `"${s}" missing on ${seed[1].slug}`);
+  await visit(page, '/destinations/europe');
+  expect(await page.locator(`a[href="/packages/${seed[1].slug}"]`).count(), 'seeded tour not listed under Europe');
+  await visit(page, '/admin/custom-packages');
+  expect(await page.getByText(seed[1].name).count(), 'seeded tour not in admin list');
+}, page);
+
+await test('editing a ready-made tour keeps its route, highlights and hotel nights', async () => {
+  const before = JSON.parse(q1("SELECT data FROM custom_packages WHERE id='TBW08'").data);
+  await visit(page, '/admin/custom-packages/TBW08');
+  const f = page.locator('form').filter({ has: page.locator('[name=name]') }).first();
+  await f.locator('[name=badge]').fill('E2E badge');
+  await submit(page, f.locator('button[type=submit], button:not([type])').filter({ hasText: /Save|Create|Publish/ }).last());
+  expect(!urlParam(page, 'error'), `error: ${urlParam(page, 'error')}`);
+  const after = JSON.parse(q1("SELECT data FROM custom_packages WHERE id='TBW08'").data);
+  expect(after.badge === 'E2E badge', 'edit not saved');
+  expect(JSON.stringify(after.countries) === JSON.stringify(before.countries), `countries changed: ${after.countries}`);
+  expect(JSON.stringify(after.cities) === JSON.stringify(before.cities), 'route changed');
+  expect(before.dest.every((d) => after.dest.includes(d)), `destinations lost: ${before.dest.filter((d) => !after.dest.includes(d))}`);
+  expect(after.detail.sightseeing?.length === before.detail.sightseeing.length, 'trip highlights lost');
+  expect(JSON.stringify(after.detail.hotels) === JSON.stringify(before.detail.hotels), `hotels changed: ${JSON.stringify(after.detail.hotels).slice(0, 200)}`);
+  expect(after.detail.itinerary.length === before.detail.itinerary.length, 'itinerary days lost');
+  expect(JSON.stringify(after.detail.includes.premium || after.detail.includes.standard) === JSON.stringify(before.detail.includes.premium), 'inclusions changed');
+}, page);
+
 await test('new package: name is required', async () => {
   await visit(page, '/admin/custom-packages/new');
   const n = q1('SELECT COUNT(*) n FROM custom_packages').n;

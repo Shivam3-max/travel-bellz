@@ -115,6 +115,20 @@ export async function saveCustomPackage(fd: FormData) {
     region, image, gallery: [...new Set(gallery)].slice(0, 8), featured: !!fd.get('featured'), hasItinerary: false,
     detail: { ...parseDetail(fd), inclusionsByClass: {} },
   };
+  // keep what this form can't show (multi-country route, highlights, hotel nights, hotel class) — e.g. on the ready-made tours
+  const od = oldData.detail || {};
+  const sameRoute = Array.isArray(oldData.cities) && oldData.cities.map((c: { name: string; nights: number }) => `${c.name}:${c.nights}`).join('|') === cities.map((c) => `${c.name}:${c.nights}`).join('|');
+  if (sameRoute && scope === 'international' && oldData.scope === 'international' && country === oldData.country && region === oldData.region) {
+    Object.assign(pkg, { cities: oldData.cities, countries: oldData.countries || pkg.countries, dest: [...new Set([...(oldData.dest || []), ...pkg.dest.filter((s) => !cities.some((c) => slugify(c.name) === s))])] });
+  }
+  const hotelKey = Object.keys(od.hotels || {})[0] || 'standard';
+  const oldHotels: { name: string; nights: number }[] = Object.values(od.hotels || {})[0] as { name: string; nights: number }[] || [];
+  const hotels = (pkg.detail.hotels as Record<string, { name: string; nights: number }[]>).standard || [];
+  Object.assign(pkg.detail, {
+    hotels: hotels.length ? { [hotelKey]: hotels.map((h) => ({ ...h, nights: oldHotels.find((o) => o.name === h.name)?.nights || 0 })) } : {},
+    ...(od.sightseeing ? { sightseeing: od.sightseeing } : {}),
+    ...(od.tourManager ? { tourManager: od.tourManager } : {}),
+  });
   pkg.hasItinerary = pkg.detail.itinerary.length > 0;
   const status = str(fd.get('status')) === 'published' ? 'published' : 'draft';
   run(`INSERT INTO custom_packages(id, data, status, created_at, updated_at) VALUES(?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET data=excluded.data, status=excluded.status, updated_at=excluded.updated_at`,

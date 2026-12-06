@@ -8,6 +8,7 @@ import { VISAS as SEED_VISAS } from '@/data/visa';
 import { RATES as SEED_RATES } from '@/data/forex';
 import { SEED_FAQS } from '@/data/faqs';
 import BANNER_ART from '../../scripts/banners/banners.json';
+import SEED_PACKAGES from '@/data/seed-packages.json';
 
 // One SQLite file for all admin-managed data. node:sqlite is built into Node 22+.
 const FILE = path.join(DATA_DIR, 'admin.db');
@@ -115,6 +116,19 @@ function seed(db: DatabaseSync) {
     }
     db.prepare("INSERT INTO settings(key, value) VALUES('banners_seeded', 'true')").run();
   }
+  // ready-made tour packages shipped with the code (src/data/seed-packages.json). Each one is added once, on the first start
+  // after the deploy that brings it; after that the admin owns it, so edits stay and a deleted package does not come back.
+  let addedPackages = 0;
+  const seededPkg = db.prepare('SELECT 1 FROM settings WHERE key=?');
+  const markPkg = db.prepare("INSERT OR IGNORE INTO settings(key, value) VALUES(?, 'true')");
+  const insPkg = db.prepare("INSERT OR IGNORE INTO custom_packages(id, data, status, created_at, updated_at) VALUES(?, ?, 'published', ?, ?)");
+  for (const p of SEED_PACKAGES as { id: string }[]) {
+    const key = `seeded_package:${p.id}`;
+    if (seededPkg.get(key)) continue;
+    addedPackages += Number(insPkg.run(p.id, JSON.stringify(p), now, now).changes);
+    markPkg.run(key);
+  }
+  if (addedPackages) db.prepare("UPDATE settings SET value = CAST(CAST(value AS INTEGER) + 1 AS TEXT) WHERE key='catalog_v'").run();
   // import enquiries saved before the database existed
   const legacy = path.join(DATA_DIR, 'leads.jsonl');
   if (fs.existsSync(legacy) && !has('SELECT COUNT(*) n FROM leads')) {

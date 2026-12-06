@@ -10,6 +10,14 @@ npm install
 npm run dev      # http://localhost:3850
 ```
 
+## Ready-made tours (seeded on deploy)
+
+`src/data/seed-packages.json` holds ready-made tours (currently the 12 Winter 2026–27 Europe group tours, ids `TBW01`–`TBW12`).
+On the first start after a deploy, any tour in that file the database hasn't seen before is added to Admin › Custom packages
+as **published**. Each id is added only once: edits made in the admin are kept, and a tour deleted in the admin does not
+come back. To ship more tours, append entries with new ids — reusing an old id does nothing. They have no price yet
+("On request"); set prices per tour in the admin.
+
 ## Package data
 
 All holiday packages come from thomascook.in and are refreshed with two scripts:

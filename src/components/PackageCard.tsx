@@ -56,7 +56,7 @@ export default function PackageCard({ p, layout = 'grid' }: { p: Pkg; layout?: '
           <div>
             {p.strike > p.price && <p className="text-xs text-ink-400 line-through">{inr(p.strike)}</p>}
             <p className="font-display text-xl font-bold text-ink-900">{inr(p.price)}</p>
-            <p className="text-[11px] text-ink-500">per adult · starting price</p>
+            <p className="text-[11px] text-ink-500">{p.price ? 'per adult · starting price' : 'ask for the latest price'}</p>
           </div>
           <div className="flex flex-col items-end gap-2">
             <CompareToggle p={mini(p)} />
