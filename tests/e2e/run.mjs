@@ -334,7 +334,7 @@ section('Admin: own packages');
 let pkgId, pkgSlug;
 await test('ready-made tours (src/data/seed-packages.json) are added once and published', async () => {
   const seed = JSON.parse(fs.readFileSync(new URL('../../src/data/seed-packages.json', import.meta.url), 'utf8'));
-  const rows = qa("SELECT id, status FROM custom_packages WHERE id LIKE 'TBW%'");
+  const rows = qa("SELECT id, status FROM custom_packages WHERE id LIKE 'TBW%' OR id LIKE 'TBA%'");
   expect(rows.length === seed.length && rows.every((r) => r.status === 'published'), `${rows.length}/${seed.length} seeded and published`);
   expect(q1("SELECT COUNT(*) n FROM settings WHERE key LIKE 'seeded_package:%'").n === seed.length, 'seeded markers missing');
   await visit(page, `/packages/${seed[1].slug}`);
@@ -343,6 +343,14 @@ await test('ready-made tours (src/data/seed-packages.json) are added once and pu
   expect(await page.locator(`a[href="/packages/${seed[1].slug}"]`).count(), 'seeded tour not listed under Europe');
   await visit(page, '/admin/custom-packages');
   expect(await page.getByText(seed[1].name).count(), 'seeded tour not in admin list');
+  // second batch (Asia, Middle East, Africa, Australia & NZ): one per region shows under its destination
+  for (const [id, dest] of [['TBA01', 'singapore'], ['TBA12', 'china'], ['TBA34', 'egypt'], ['TBA11', 'south-africa'], ['TBA32', 'australia'], ['TBA45', 'vietnam']]) {
+    const p = seed.find((x) => x.id === id);
+    await visit(page, `/packages/${p.slug}`);
+    expect(await page.getByText('Day-wise itinerary', { exact: false }).count(), `itinerary missing on ${p.slug}`);
+    await visit(page, `/destinations/${dest}`);
+    expect(await page.locator(`a[href="/packages/${p.slug}"]`).count(), `${id} not listed under ${dest}`);
+  }
 }, page);
 
 await test('editing a ready-made tour keeps its route, highlights and hotel nights', async () => {

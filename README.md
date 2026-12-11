@@ -12,7 +12,8 @@ npm run dev      # http://localhost:3850
 
 ## Ready-made tours (seeded on deploy)
 
-`src/data/seed-packages.json` holds ready-made tours (currently the 12 Winter 2026–27 Europe group tours, ids `TBW01`–`TBW12`).
+`src/data/seed-packages.json` holds ready-made tours: the 12 Winter 2026–27 Europe group tours (ids `TBW01`–`TBW12`) and
+49 group tours across South East Asia, China & Japan, the Middle East, Africa and Australia & New Zealand (ids `TBA01`–`TBA49`).
 On the first start after a deploy, any tour in that file the database hasn't seen before is added to Admin › Custom packages
 as **published**. Each id is added only once: edits made in the admin are kept, and a tour deleted in the admin does not
 come back. To ship more tours, append entries with new ids — reusing an old id does nothing. They have no price yet
