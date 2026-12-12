@@ -21,7 +21,7 @@ export default async function Settings({ searchParams }: { searchParams: Promise
           <div className="grid gap-4 sm:grid-cols-2">
             <F k="name" label="Brand name" /><F k="legalName" label="Legal name" />
             <F k="tagline" label="Tagline" /><F k="partnerLine" label="Partner line" hint="Shown in the top bar and footer" />
-            <F k="phone" label="Phone (display)" /><F k="whatsapp" label="WhatsApp number" hint="With country code, e.g. 919167462168" />
+            <F k="phone" label="Phone (display)" /><F k="whatsapp" label="WhatsApp number" hint="With country code, e.g. 919915919988" />
             <F k="email" label="Email" /><F k="hours" label="Office hours" />
             <div className="sm:col-span-2"><F k="address" label="Office address" area /></div>
             <F k="mapQuery" label="Google Maps search text" hint="Used for “Get directions”" /><F k="gstin" label="GSTIN (optional)" />

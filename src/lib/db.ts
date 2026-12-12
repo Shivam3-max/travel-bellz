@@ -116,6 +116,12 @@ function seed(db: DatabaseSync) {
     }
     db.prepare("INSERT INTO settings(key, value) VALUES('banners_seeded', 'true')").run();
   }
+  // the WhatsApp line used to default to the call number; move sites still on that old default to the real WhatsApp
+  // number, once (a number set in Admin › Settings is left alone)
+  if (!has("SELECT COUNT(*) n FROM settings WHERE key='whatsapp_v2'")) {
+    db.prepare("UPDATE settings SET value=? WHERE key='whatsapp' AND value IN (?, ?, '\"\"')").run(JSON.stringify(defaultSite.whatsapp), JSON.stringify('919167462168'), JSON.stringify('+919167462168'));
+    db.prepare("INSERT INTO settings(key, value) VALUES('whatsapp_v2', 'true')").run();
+  }
   // ready-made tour packages shipped with the code (src/data/seed-packages.json). Each one is added once, on the first start
   // after the deploy that brings it; after that the admin owns it, so edits stay and a deleted package does not come back.
   let addedPackages = 0;

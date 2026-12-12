@@ -6,7 +6,7 @@ export const site = {
   partnerLine: 'Authorised Thomas Cook India franchise partner',
   phone: '+91 91674 62168',
   phoneHref: 'tel:+919167462168',
-  whatsapp: '919167462168', // assumed same as phone — change in Admin → Settings if different
+  whatsapp: '919915919988', // WhatsApp line (differs from the call number); change in Admin → Settings
   email: 'connect@travelbellz.com',
   address: 'First Floor, SCO 137, near Raffles Hospital, Sector 14, Panchkula, Haryana 134113',
   hours: 'Mon–Sat, 10:00 am – 7:00 pm',
