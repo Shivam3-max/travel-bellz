@@ -2,7 +2,8 @@ import { PageHeader, Card, Field, Notice, inputCls } from '@/components/admin/ui
 import { Submit } from '@/components/admin/client';
 import { requireUser } from '@/lib/auth';
 import { getSettings } from '@/lib/content';
-import { saveSettings } from '@/lib/admin/content-actions';
+import { saveSettings, testSheet } from '@/lib/admin/content-actions';
+import { DEFAULT_SHEET_TAB } from '@/lib/sheet';
 
 export const metadata = { title: 'Site settings' };
 export default async function Settings({ searchParams }: { searchParams: Promise<Record<string, string>> }) {
@@ -38,8 +39,22 @@ export default async function Settings({ searchParams }: { searchParams: Promise
           <Card title="SEO & notifications">
             <div className="grid gap-4"><F k="seoTitle" label="Default page title" /><F k="seoDescription" label="Default meta description" area /><F k="leadEmail" label="Lead notification email" hint="Where new enquiries should be emailed once an email service is connected" /></div>
           </Card>
+          <Card title="Google Sheet (enquiry log)" sub="Every new enquiry — website forms and leads staff add here — is also added as a row to one tab of your Google Sheet. Setup steps: docs/google-sheet-enquiries.md">
+            <div className="grid gap-4">
+              <F k="sheetWebhook" label="Apps Script web app URL" hint="https://script.google.com/macros/s/…/exec — leave empty to switch this off" />
+              <div className="grid gap-4 sm:grid-cols-2">
+                <F k="sheetTab" label="Tab name" hint={`The sheet tab to write to (default “${DEFAULT_SHEET_TAB}”); created if missing`} />
+                <F k="sheetSecret" label="Secret word" hint="Must match SECRET in the Apps Script" />
+              </div>
+            </div>
+          </Card>
           <Submit>Save settings</Submit>
         </div>
+      </form>
+      <form action={testSheet} className="mt-4 flex flex-wrap items-center gap-3 xl:justify-end">
+        {sp.sheet === 'ok' && <span className="text-sm font-medium text-emerald-700">Test row sent — check your Google Sheet.</span>}
+        <span className="text-sm text-slate-500">Save first, then</span>
+        <button className="rounded-xl border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50" disabled={!s.sheetWebhook}>Send a test row to the Google Sheet</button>
       </form>
     </>
   );

@@ -7,6 +7,7 @@ export type Settings = {
   address: string; hours: string; mapQuery: string; mapEmbed: string; gstin: string;
   instagram: string; facebook: string; youtube: string; linkedin: string;
   announcement: string; announcementLink: string; seoTitle: string; seoDescription: string; leadEmail: string; forexUpdated: string;
+  sheetWebhook?: string; sheetTab?: string; sheetSecret?: string;
 };
 
 export function getSettings(): Settings {

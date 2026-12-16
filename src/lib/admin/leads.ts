@@ -2,7 +2,9 @@
 import { redirect } from 'next/navigation';
 import { revalidatePath } from 'next/cache';
 import { get, run, now, audit } from '../db';
+import { after } from 'next/server';
 import { requireUser } from '../auth';
+import { sendToSheet } from '../sheet';
 import { LEAD_STATUSES } from './constants';
 
 
@@ -62,6 +64,8 @@ export async function createLead(fd: FormData) {
     String(fd.get('source') || 'walk-in'), 'new', u.role === 'agent' ? u.id : (fd.get('assigned_to') ? Number(fd.get('assigned_to')) : null),
     Number(String(fd.get('value') || '0').replace(/[^\d]/g, '')) || 0, now());
   audit(u, 'create_lead', 'lead', String(r.lastInsertRowid));
+  after(() => sendToSheet({ id: r.lastInsertRowid, kind: String(fd.get('kind') || 'holiday'), name, phone, email: String(fd.get('email') || ''),
+    context: String(fd.get('context') || ''), message: String(fd.get('message') || ''), source: `${String(fd.get('source') || 'walk-in')} (added by ${u.name || 'staff'})` }));
   redirect(`/admin/leads/${r.lastInsertRowid}?created=1`);
 }
 

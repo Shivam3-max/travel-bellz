@@ -5,6 +5,7 @@ import { redirect } from 'next/navigation';
 import { revalidatePath } from 'next/cache';
 import { get, run, now, audit } from '../db';
 import { requireUser } from '../auth';
+import { sendToSheet } from '../sheet';
 import { saveUpload, UPLOAD_DIR } from './media';
 
 const str = (v: FormDataEntryValue | null, max = 500) => String(v ?? '').trim().slice(0, max);
@@ -128,11 +129,24 @@ export async function deleteMedia(fd: FormData) {
 }
 
 // ---------- Settings ----------
-const SETTING_KEYS = ['name', 'legalName', 'tagline', 'partnerLine', 'phone', 'whatsapp', 'email', 'address', 'hours', 'mapQuery', 'mapEmbed', 'gstin', 'instagram', 'facebook', 'youtube', 'linkedin', 'announcement', 'announcementLink', 'seoTitle', 'seoDescription', 'leadEmail'];
+const SETTING_KEYS = ['name', 'legalName', 'tagline', 'partnerLine', 'phone', 'whatsapp', 'email', 'address', 'hours', 'mapQuery', 'mapEmbed', 'gstin', 'instagram', 'facebook', 'youtube', 'linkedin', 'announcement', 'announcementLink', 'seoTitle', 'seoDescription', 'leadEmail', 'sheetWebhook', 'sheetTab', 'sheetSecret'];
 export async function saveSettings(fd: FormData) {
   const u = await requireUser('settings');
+  const hook = str(fd.get('sheetWebhook'), 500);
+  if (hook && !/^https:\/\/script\.google\.com\//.test(hook)) err('/admin/settings', 'The Google Sheet link must be the Apps Script web app URL (https://script.google.com/macros/s/…/exec).');
   const ins = 'INSERT INTO settings(key, value) VALUES(?, ?) ON CONFLICT(key) DO UPDATE SET value=excluded.value';
-  for (const k of SETTING_KEYS) if (fd.has(k)) run(ins, k, JSON.stringify(str(fd.get(k), k === 'mapEmbed' || k === 'seoDescription' ? 1500 : 300)));
+  for (const k of SETTING_KEYS) if (fd.has(k)) run(ins, k, JSON.stringify(str(fd.get(k), k === 'mapEmbed' || k === 'seoDescription' || k === 'sheetWebhook' ? 1500 : 300)));
   audit(u, 'update_settings', 'settings', '');
   done('/admin/settings?saved=1');
+}
+
+export async function testSheet() {
+  const u = await requireUser('settings');
+  let msg = '';
+  try {
+    await sendToSheet({ kind: 'test', name: 'Test enquiry (you can delete this row)', phone: '0000000000', message: 'Sent from Admin → Site settings to check the Google Sheet link.', source: `test by ${u.name}` }, { throwOnError: true });
+  } catch (e) { msg = e instanceof Error ? e.message : 'Could not reach Google.'; }
+  audit(u, 'test_sheet', 'settings', msg ? 'failed' : 'ok');
+  if (msg) err('/admin/settings', 'Google Sheet test failed: ' + msg);
+  redirect('/admin/settings?sheet=ok');
 }

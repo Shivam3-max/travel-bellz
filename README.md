@@ -53,6 +53,7 @@ fits each slot. Photos without copies still work; they just load the full-size o
 - Privacy policy and terms (placeholders)
 - Team and office photos on /about; Google Maps embed URL in Site settings
 - Enquiries are saved to the admin Leads section — connect an email/WhatsApp notification service before launch
+- Optional: every enquiry can also be copied into one tab of a Google Sheet (Admin → Site settings → Google Sheet) — setup in [docs/google-sheet-enquiries.md](docs/google-sheet-enquiries.md)
 - Thomas Cook's approval for franchise wording and any use of its brand marks
 
 ## Admin panel — http://localhost:3850/admin
